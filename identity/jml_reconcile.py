@@ -8,23 +8,33 @@ import csv
 import json
 import sys
 
-from identity.common import finding, load_json, load_policy, print_findings
+from identity.common import InputError, check_types, finding, load_json, load_policy, print_findings, require
+
+ROSTER_COLUMNS = {"hr_id", "status", "department"}
 
 
 def load_roster(path):
     with open(path, newline="", encoding="utf-8") as fh:
-        return list(csv.DictReader(fh))
+        reader = csv.DictReader(fh)
+        missing = ROSTER_COLUMNS - set(reader.fieldnames or [])
+        if missing:
+            raise InputError("%s is missing column(s): %s" % (path, ", ".join(sorted(missing))))
+        return list(reader)
 
 
 def reconcile(hr_rows, users, groups, policy):
+    check_types(users, {"upn": str, "enabled": bool, "hr_id": str}, "users")
+    if not isinstance(groups, dict):
+        raise InputError("directory_groups: expected an object of account to group list")
     dept_groups = {d: set(g) for d, g in policy["department_groups"].items()}
     scoped = set().union(*dept_groups.values())
     hr = {r["hr_id"]: r for r in hr_rows}
     out = []
-    for u in users:
-        if not u.get("enabled"):
+    for n, u in enumerate(users):
+        if u.get("enabled") is False:
             continue
-        upn, rec = u["upn"], hr.get(u.get("hr_id", ""))
+        upn = require(u, "upn", "users", n)
+        rec = hr.get(u.get("hr_id") or "")
         if rec is None:
             out.append(finding(policy, "JML-03", upn, "enabled account with no HR record"))
             continue
@@ -48,7 +58,11 @@ def main(argv=None):
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args(argv)
     policy = load_policy(args.policy) if args.policy else load_policy()
-    result = reconcile(load_roster(args.hr_roster), load_json(args.users), load_json(args.groups), policy)
+    try:
+        result = reconcile(load_roster(args.hr_roster), load_json(args.users), load_json(args.groups), policy)
+    except InputError as exc:
+        print("input error: %s" % exc, file=sys.stderr)
+        return 2
     print(json.dumps(result, indent=2)) if args.json else print_findings(result)
     return 1 if result else 0
 

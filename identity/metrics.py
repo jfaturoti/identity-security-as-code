@@ -6,17 +6,28 @@ import argparse
 import json
 import sys
 
-from identity.common import load_json, load_policy
+from identity.common import InputError, check_types, load_json, load_policy, require
+
+FIELDS = {"upn": str, "enabled": bool, "mfa_registered": bool, "last_sign_in_days": int,
+          "privileged_roles": list, "hr_id": str}
 
 
 def compute(users, dormant_days):
-    enabled = [u for u in users if u.get("enabled")]
+    """Missing fields count as the worse case: unknown enabled state counts as enabled,
+    unknown MFA as not registered, and unknown last sign-in as dormant."""
+    check_types(users, FIELDS, "users")
+    for n, u in enumerate(users):
+        require(u, "upn", "users", n)
+    enabled = [u for u in users if u.get("enabled") is not False]
     total = len(enabled) or 1
+    no_mfa = [u for u in enabled if u.get("mfa_registered") is not True]
     return {
         "enabled_accounts": len(enabled),
-        "mfa_coverage_pct": round(100.0 * sum(1 for u in enabled if u.get("mfa_registered")) / total, 1),
-        "privileged_without_mfa": sum(1 for u in enabled if u.get("privileged_roles") and not u.get("mfa_registered")),
-        "dormant_enabled_accounts": sum(1 for u in enabled if u.get("last_sign_in_days", 0) > dormant_days),
+        "mfa_coverage_pct": round(100.0 * (len(enabled) - len(no_mfa)) / total, 1),
+        "privileged_without_mfa": sum(1 for u in no_mfa if u.get("privileged_roles")),
+        "dormant_enabled_accounts": sum(1 for u in enabled
+                                        if u.get("last_sign_in_days") is None
+                                        or u["last_sign_in_days"] > dormant_days),
         "accounts_without_hr_record": sum(1 for u in enabled if not u.get("hr_id")),
         "privileged_accounts": sum(1 for u in enabled if u.get("privileged_roles")),
     }
@@ -39,7 +50,11 @@ def main(argv=None):
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args(argv)
     policy = load_policy(args.policy) if args.policy else load_policy()
-    rows = evaluate(compute(load_json(args.users), policy["metrics"]["dormant_days"]), policy)
+    try:
+        rows = evaluate(compute(load_json(args.users), policy["metrics"]["dormant_days"]), policy)
+    except InputError as exc:
+        print("input error: %s" % exc, file=sys.stderr)
+        return 2
     if args.json:
         print(json.dumps(rows, indent=2))
     else:

@@ -4,6 +4,7 @@ Each run gets its own folder under --evidence-dir, so no run overwrites another.
 detects edits made after the run; keep a copy somewhere the runner cannot write to, or the seal
 only detects accidents. metrics_history.csv gains one row per run so trends can be charted.
 Exits 1 when there are findings or failed thresholds, so the run can gate a pipeline.
+Exits 2 and writes no evidence when the input cannot be trusted.
 """
 import argparse
 import csv
@@ -14,7 +15,7 @@ import os
 import sys
 
 from identity import jml_reconcile, metrics, nhi_inventory
-from identity.common import load_json, load_policy
+from identity.common import InputError, load_json, load_policy
 
 HISTORY_FIELDS = ["run", "enabled_accounts", "mfa_coverage_pct", "privileged_without_mfa",
                   "dormant_enabled_accounts", "accounts_without_hr_record", "privileged_accounts",
@@ -67,7 +68,11 @@ def main(argv=None):
     ap.add_argument("--policy", default=None)
     args = ap.parse_args(argv)
     policy = load_policy(args.policy) if args.policy else load_policy()
-    out, found, rows = run(args.data, args.evidence_dir, policy)
+    try:
+        out, found, rows = run(args.data, args.evidence_dir, policy)
+    except InputError as exc:
+        print("input error, no evidence written: %s" % exc, file=sys.stderr)
+        return 2
     failed = [r for r in rows if not r["pass"]]
     print("evidence: %s" % out)
     print("findings: %d (high %d, medium %d)  failed thresholds: %d" % (
