@@ -15,6 +15,9 @@ All data in `sample/` and `tests/fixtures/` is made up. Nothing here connects to
 | NHI-02 | medium | Non-human identity unused past the stale limit | AC-2(3) |
 | NHI-03 | high | Secret older than the rotation limit | IA-5 |
 | NHI-04 | high | Privileged credential not vaulted | AC-6, IA-5 |
+| NHI-05 | high | Secret age unknown, so rotation cannot be confirmed | IA-5 |
+| NHI-06 | medium | Last use unknown, so staleness cannot be confirmed | AC-2(3) |
+| NHI-07 | high | Privilege or vault status unknown | AC-6, IA-5 |
 | JML-01 | high | Leaver's account still enabled | AC-2, PS-4 |
 | JML-02 | medium | Mover kept access from a previous department | AC-2, PS-5 |
 | JML-03 | medium | Enabled account with no HR record | AC-2 |
@@ -39,7 +42,34 @@ python -m identity.jml_reconcile sample/hr_roster.csv sample/users.json sample/d
 python -m unittest discover -s tests -v
 ```
 
-Each command exits 1 when it finds something.
+Exit codes: 0 clean, 1 findings or failed thresholds, 2 input that cannot be trusted.
+
+## Guardrails
+
+**How the checks behave**
+- **Read-only.** The checks read local export files. They make no network calls and change no accounts.
+- **Missing data never passes.** A non-human identity with no recorded secret age, last use or
+  vault status gets a finding (NHI-05 to NHI-07). For user metrics, an unknown MFA status counts as
+  not registered, an unknown last sign-in counts as dormant, and an unknown enabled state counts as
+  enabled.
+- **Untrusted input stops the run.** Invalid JSON, a field with the wrong type, a missing account
+  name or a roster missing a required column ends the run with exit code 2 and writes no evidence.
+- **Findings fail the run.** Any finding or failed threshold exits 1, so a pipeline stops.
+- **Changes to policy are reviewed.** Rules, thresholds and group mappings live in `policy.json`,
+  so every change shows up in version history.
+- **Evidence is sealed.** Each run is checksummed, and tests confirm that an edited file breaks the seal.
+- **Standard library only.** No third-party packages in the checks.
+
+**Handling real data**
+- Exports from a real tenant contain account names and access details. Keep them outside this
+  repository and never commit them; `.gitignore` excludes `evidence/`, but not files you place elsewhere.
+- Evidence folders from real runs list the accounts that failed checks. Store them where access is
+  limited to the people who review them, and keep the `SHA256SUMS` copy somewhere the runner cannot write to.
+- Use read-only credentials for any export, scoped to the data the checks need.
+
+**In the repository**
+- CI scans the full history for committed secrets with gitleaks on every push.
+- The labs are marked as labs and have not been applied to real systems.
 
 ## Evidence
 
