@@ -1,0 +1,33 @@
+{
+  "nhi": {"rotation_days": 90, "stale_days": 90},
+  "metrics": {
+    "dormant_days": 90,
+    "thresholds": {
+      "mfa_coverage_pct": [">=", 98.0],
+      "privileged_without_mfa": ["<=", 0],
+      "dormant_enabled_accounts": ["<=", 0],
+      "accounts_without_hr_record": ["<=", 0]
+    }
+  },
+  "department_groups": {
+    "Finance": ["finance-users"],
+    "Engineering": ["engineering-users"],
+    "Operations": ["operations-users"],
+    "IT": ["it-users", "it-admins"]
+  },
+  "rules": {
+    "NHI-01": {"severity": "medium", "title": "Non-human identity has no accountable owner", "nist_800_53": ["AC-2"]},
+    "NHI-02": {"severity": "medium", "title": "Non-human identity unused past the stale limit", "nist_800_53": ["AC-2(3)"]},
+    "NHI-03": {"severity": "high", "title": "Secret older than the rotation limit", "nist_800_53": ["IA-5"]},
+    "NHI-04": {"severity": "high", "title": "Privileged credential not vaulted", "nist_800_53": ["AC-6", "IA-5"]},
+    "JML-01": {"severity": "high", "title": "Leaver's account still enabled", "nist_800_53": ["AC-2", "PS-4"]},
+    "JML-02": {"severity": "medium", "title": "Mover kept access from a previous department", "nist_800_53": ["AC-2", "PS-5"]},
+    "JML-03": {"severity": "medium", "title": "Enabled account with no HR record", "nist_800_53": ["AC-2"]}
+  },
+  "metric_controls": {
+    "mfa_coverage_pct": ["IA-2(1)", "IA-2(2)"],
+    "privileged_without_mfa": ["IA-2(1)"],
+    "dormant_enabled_accounts": ["AC-2(3)"],
+    "accounts_without_hr_record": ["AC-2"]
+  }
+}

@@ -1,0 +1,1536 @@
+{
+ "user0000@example.org": [
+  "it-users"
+ ],
+ "user0001@example.org": [
+  "engineering-users"
+ ],
+ "user0002@example.org": [
+  "engineering-users"
+ ],
+ "user0003@example.org": [
+  "engineering-users"
+ ],
+ "user0004@example.org": [
+  "it-users"
+ ],
+ "user0005@example.org": [
+  "finance-users"
+ ],
+ "user0006@example.org": [
+  "operations-users"
+ ],
+ "user0007@example.org": [
+  "it-users"
+ ],
+ "user0008@example.org": [
+  "operations-users"
+ ],
+ "user0009@example.org": [
+  "finance-users"
+ ],
+ "user0010@example.org": [
+  "engineering-users"
+ ],
+ "user0011@example.org": [
+  "operations-users"
+ ],
+ "user0012@example.org": [
+  "engineering-users"
+ ],
+ "user0013@example.org": [
+  "operations-users"
+ ],
+ "user0014@example.org": [
+  "engineering-users"
+ ],
+ "user0015@example.org": [
+  "operations-users"
+ ],
+ "user0016@example.org": [
+  "it-users"
+ ],
+ "user0017@example.org": [
+  "finance-users"
+ ],
+ "user0018@example.org": [
+  "engineering-users"
+ ],
+ "user0019@example.org": [
+  "engineering-users"
+ ],
+ "user0020@example.org": [
+  "operations-users"
+ ],
+ "user0021@example.org": [
+  "operations-users"
+ ],
+ "user0022@example.org": [
+  "engineering-users"
+ ],
+ "user0023@example.org": [
+  "it-users"
+ ],
+ "user0024@example.org": [
+  "it-users"
+ ],
+ "user0025@example.org": [
+  "finance-users"
+ ],
+ "user0026@example.org": [
+  "it-users"
+ ],
+ "user0027@example.org": [
+  "it-users"
+ ],
+ "user0028@example.org": [
+  "finance-users"
+ ],
+ "user0029@example.org": [
+  "it-users"
+ ],
+ "user0030@example.org": [
+  "it-users"
+ ],
+ "user0031@example.org": [
+  "finance-users"
+ ],
+ "user0032@example.org": [
+  "it-users",
+  "it-admins"
+ ],
+ "user0033@example.org": [
+  "finance-users"
+ ],
+ "user0034@example.org": [
+  "engineering-users"
+ ],
+ "user0035@example.org": [
+  "operations-users"
+ ],
+ "user0036@example.org": [
+  "it-users"
+ ],
+ "user0037@example.org": [
+  "finance-users"
+ ],
+ "user0038@example.org": [
+  "it-users"
+ ],
+ "user0039@example.org": [
+  "it-users"
+ ],
+ "user0040@example.org": [
+  "finance-users",
+  "engineering-users"
+ ],
+ "user0041@example.org": [
+  "finance-users"
+ ],
+ "user0042@example.org": [
+  "operations-users"
+ ],
+ "user0043@example.org": [
+  "engineering-users"
+ ],
+ "user0044@example.org": [
+  "finance-users"
+ ],
+ "user0045@example.org": [
+  "it-users"
+ ],
+ "user0046@example.org": [
+  "operations-users"
+ ],
+ "user0047@example.org": [
+  "engineering-users"
+ ],
+ "user0048@example.org": [
+  "finance-users"
+ ],
+ "user0049@example.org": [
+  "finance-users"
+ ],
+ "user0050@example.org": [
+  "operations-users"
+ ],
+ "user0051@example.org": [
+  "operations-users"
+ ],
+ "user0052@example.org": [
+  "engineering-users"
+ ],
+ "user0053@example.org": [
+  "engineering-users"
+ ],
+ "user0054@example.org": [
+  "it-users"
+ ],
+ "user0055@example.org": [
+  "finance-users"
+ ],
+ "user0056@example.org": [
+  "engineering-users",
+  "operations-users"
+ ],
+ "user0057@example.org": [
+  "operations-users"
+ ],
+ "user0058@example.org": [
+  "engineering-users"
+ ],
+ "user0059@example.org": [
+  "finance-users"
+ ],
+ "user0060@example.org": [
+  "it-users",
+  "it-admins"
+ ],
+ "user0061@example.org": [
+  "operations-users"
+ ],
+ "user0062@example.org": [
+  "operations-users"
+ ],
+ "user0063@example.org": [
+  "finance-users"
+ ],
+ "user0064@example.org": [
+  "it-users",
+  "it-admins"
+ ],
+ "user0065@example.org": [
+  "it-users"
+ ],
+ "user0066@example.org": [
+  "it-users"
+ ],
+ "user0067@example.org": [
+  "engineering-users"
+ ],
+ "user0068@example.org": [
+  "engineering-users"
+ ],
+ "user0069@example.org": [
+  "it-users"
+ ],
+ "user0070@example.org": [
+  "it-users"
+ ],
+ "user0071@example.org": [
+  "operations-users"
+ ],
+ "user0072@example.org": [
+  "engineering-users"
+ ],
+ "user0073@example.org": [
+  "finance-users"
+ ],
+ "user0074@example.org": [
+  "engineering-users"
+ ],
+ "user0075@example.org": [
+  "engineering-users"
+ ],
+ "user0076@example.org": [
+  "operations-users"
+ ],
+ "user0077@example.org": [
+  "operations-users"
+ ],
+ "user0078@example.org": [
+  "finance-users"
+ ],
+ "user0079@example.org": [
+  "engineering-users"
+ ],
+ "user0080@example.org": [
+  "it-users"
+ ],
+ "user0081@example.org": [
+  "engineering-users"
+ ],
+ "user0082@example.org": [
+  "operations-users"
+ ],
+ "user0083@example.org": [
+  "finance-users"
+ ],
+ "user0084@example.org": [
+  "it-users"
+ ],
+ "user0085@example.org": [
+  "engineering-users"
+ ],
+ "user0086@example.org": [
+  "operations-users"
+ ],
+ "user0087@example.org": [
+  "engineering-users"
+ ],
+ "user0088@example.org": [
+  "operations-users"
+ ],
+ "user0089@example.org": [
+  "engineering-users"
+ ],
+ "user0090@example.org": [
+  "it-users"
+ ],
+ "user0091@example.org": [
+  "operations-users"
+ ],
+ "user0092@example.org": [
+  "operations-users"
+ ],
+ "user0093@example.org": [
+  "finance-users"
+ ],
+ "user0094@example.org": [
+  "it-users"
+ ],
+ "user0095@example.org": [
+  "finance-users"
+ ],
+ "user0096@example.org": [
+  "it-users"
+ ],
+ "user0097@example.org": [
+  "engineering-users"
+ ],
+ "user0098@example.org": [
+  "operations-users"
+ ],
+ "user0099@example.org": [
+  "engineering-users"
+ ],
+ "user0100@example.org": [
+  "finance-users"
+ ],
+ "user0101@example.org": [
+  "it-users"
+ ],
+ "user0102@example.org": [
+  "operations-users"
+ ],
+ "user0103@example.org": [
+  "finance-users"
+ ],
+ "user0104@example.org": [
+  "operations-users"
+ ],
+ "user0105@example.org": [
+  "engineering-users"
+ ],
+ "user0106@example.org": [
+  "engineering-users"
+ ],
+ "user0107@example.org": [
+  "finance-users"
+ ],
+ "user0108@example.org": [
+  "it-users"
+ ],
+ "user0109@example.org": [
+  "operations-users"
+ ],
+ "user0110@example.org": [
+  "operations-users"
+ ],
+ "user0111@example.org": [
+  "it-users"
+ ],
+ "user0112@example.org": [
+  "operations-users"
+ ],
+ "user0113@example.org": [
+  "it-users"
+ ],
+ "user0114@example.org": [
+  "engineering-users"
+ ],
+ "user0115@example.org": [
+  "finance-users"
+ ],
+ "user0116@example.org": [
+  "it-users"
+ ],
+ "user0117@example.org": [
+  "operations-users"
+ ],
+ "user0118@example.org": [
+  "engineering-users"
+ ],
+ "user0119@example.org": [
+  "finance-users"
+ ],
+ "user0120@example.org": [
+  "operations-users"
+ ],
+ "user0121@example.org": [
+  "operations-users"
+ ],
+ "user0122@example.org": [
+  "operations-users"
+ ],
+ "user0123@example.org": [
+  "it-users"
+ ],
+ "user0124@example.org": [
+  "it-users"
+ ],
+ "user0125@example.org": [
+  "engineering-users"
+ ],
+ "user0126@example.org": [
+  "operations-users"
+ ],
+ "user0127@example.org": [
+  "it-users"
+ ],
+ "user0128@example.org": [
+  "finance-users"
+ ],
+ "user0129@example.org": [
+  "finance-users"
+ ],
+ "user0130@example.org": [
+  "engineering-users"
+ ],
+ "user0131@example.org": [
+  "operations-users"
+ ],
+ "user0132@example.org": [
+  "it-users"
+ ],
+ "user0133@example.org": [
+  "finance-users"
+ ],
+ "user0134@example.org": [
+  "operations-users"
+ ],
+ "user0135@example.org": [
+  "engineering-users"
+ ],
+ "user0136@example.org": [
+  "engineering-users"
+ ],
+ "user0137@example.org": [
+  "finance-users"
+ ],
+ "user0138@example.org": [
+  "engineering-users"
+ ],
+ "user0139@example.org": [
+  "it-users"
+ ],
+ "user0140@example.org": [
+  "operations-users"
+ ],
+ "user0141@example.org": [
+  "operations-users"
+ ],
+ "user0142@example.org": [
+  "engineering-users"
+ ],
+ "user0143@example.org": [
+  "operations-users"
+ ],
+ "user0144@example.org": [
+  "it-users"
+ ],
+ "user0145@example.org": [
+  "operations-users"
+ ],
+ "user0146@example.org": [
+  "finance-users"
+ ],
+ "user0147@example.org": [
+  "it-users"
+ ],
+ "user0148@example.org": [
+  "engineering-users"
+ ],
+ "user0149@example.org": [
+  "engineering-users"
+ ],
+ "user0150@example.org": [
+  "finance-users"
+ ],
+ "user0151@example.org": [
+  "operations-users"
+ ],
+ "user0152@example.org": [
+  "engineering-users"
+ ],
+ "user0153@example.org": [
+  "engineering-users"
+ ],
+ "user0154@example.org": [
+  "it-users"
+ ],
+ "user0155@example.org": [
+  "finance-users"
+ ],
+ "user0156@example.org": [
+  "operations-users"
+ ],
+ "user0157@example.org": [
+  "operations-users"
+ ],
+ "user0158@example.org": [
+  "finance-users"
+ ],
+ "user0159@example.org": [
+  "operations-users"
+ ],
+ "user0160@example.org": [
+  "engineering-users"
+ ],
+ "user0161@example.org": [
+  "finance-users"
+ ],
+ "user0162@example.org": [
+  "it-users"
+ ],
+ "user0163@example.org": [
+  "finance-users"
+ ],
+ "user0164@example.org": [
+  "it-users"
+ ],
+ "user0165@example.org": [
+  "engineering-users"
+ ],
+ "user0166@example.org": [
+  "engineering-users"
+ ],
+ "user0167@example.org": [
+  "it-users"
+ ],
+ "user0168@example.org": [
+  "engineering-users"
+ ],
+ "user0169@example.org": [
+  "engineering-users"
+ ],
+ "user0170@example.org": [
+  "engineering-users"
+ ],
+ "user0171@example.org": [
+  "it-users"
+ ],
+ "user0172@example.org": [
+  "finance-users"
+ ],
+ "user0173@example.org": [
+  "finance-users"
+ ],
+ "user0174@example.org": [
+  "it-users",
+  "it-admins"
+ ],
+ "user0175@example.org": [
+  "operations-users"
+ ],
+ "user0176@example.org": [
+  "engineering-users"
+ ],
+ "user0177@example.org": [
+  "engineering-users"
+ ],
+ "user0178@example.org": [
+  "operations-users"
+ ],
+ "user0179@example.org": [
+  "operations-users"
+ ],
+ "user0180@example.org": [
+  "operations-users"
+ ],
+ "user0181@example.org": [
+  "it-users"
+ ],
+ "user0182@example.org": [
+  "finance-users"
+ ],
+ "user0183@example.org": [
+  "finance-users"
+ ],
+ "user0184@example.org": [
+  "finance-users"
+ ],
+ "user0185@example.org": [
+  "engineering-users"
+ ],
+ "user0186@example.org": [
+  "finance-users"
+ ],
+ "user0187@example.org": [
+  "engineering-users"
+ ],
+ "user0188@example.org": [
+  "finance-users"
+ ],
+ "user0189@example.org": [
+  "it-users"
+ ],
+ "user0190@example.org": [
+  "finance-users"
+ ],
+ "user0191@example.org": [
+  "finance-users"
+ ],
+ "user0192@example.org": [
+  "it-users"
+ ],
+ "user0193@example.org": [
+  "operations-users"
+ ],
+ "user0194@example.org": [
+  "engineering-users"
+ ],
+ "user0195@example.org": [
+  "engineering-users"
+ ],
+ "user0196@example.org": [
+  "engineering-users"
+ ],
+ "user0197@example.org": [
+  "it-users"
+ ],
+ "user0198@example.org": [
+  "engineering-users"
+ ],
+ "user0199@example.org": [
+  "operations-users"
+ ],
+ "user0200@example.org": [
+  "engineering-users"
+ ],
+ "user0201@example.org": [
+  "finance-users"
+ ],
+ "user0202@example.org": [
+  "it-users"
+ ],
+ "user0203@example.org": [
+  "it-users"
+ ],
+ "user0204@example.org": [
+  "it-users"
+ ],
+ "user0205@example.org": [
+  "it-users"
+ ],
+ "user0206@example.org": [
+  "engineering-users"
+ ],
+ "user0207@example.org": [
+  "finance-users"
+ ],
+ "user0208@example.org": [
+  "engineering-users"
+ ],
+ "user0209@example.org": [
+  "it-users"
+ ],
+ "user0210@example.org": [
+  "operations-users"
+ ],
+ "user0211@example.org": [
+  "finance-users"
+ ],
+ "user0212@example.org": [
+  "engineering-users"
+ ],
+ "user0213@example.org": [
+  "operations-users"
+ ],
+ "user0214@example.org": [
+  "it-users"
+ ],
+ "user0215@example.org": [
+  "finance-users"
+ ],
+ "user0216@example.org": [
+  "operations-users"
+ ],
+ "user0217@example.org": [
+  "operations-users"
+ ],
+ "user0218@example.org": [
+  "engineering-users"
+ ],
+ "user0219@example.org": [
+  "operations-users"
+ ],
+ "user0220@example.org": [
+  "engineering-users"
+ ],
+ "user0221@example.org": [
+  "operations-users"
+ ],
+ "user0222@example.org": [
+  "finance-users"
+ ],
+ "user0223@example.org": [
+  "finance-users"
+ ],
+ "user0224@example.org": [
+  "it-users"
+ ],
+ "user0225@example.org": [
+  "it-users"
+ ],
+ "user0226@example.org": [
+  "operations-users"
+ ],
+ "user0227@example.org": [
+  "it-users",
+  "it-admins"
+ ],
+ "user0228@example.org": [
+  "engineering-users"
+ ],
+ "user0229@example.org": [
+  "finance-users"
+ ],
+ "user0230@example.org": [
+  "it-users"
+ ],
+ "user0231@example.org": [
+  "it-users"
+ ],
+ "user0232@example.org": [
+  "finance-users"
+ ],
+ "user0233@example.org": [
+  "engineering-users"
+ ],
+ "user0234@example.org": [
+  "operations-users"
+ ],
+ "user0235@example.org": [
+  "engineering-users"
+ ],
+ "user0236@example.org": [
+  "operations-users"
+ ],
+ "user0237@example.org": [
+  "it-users"
+ ],
+ "user0238@example.org": [
+  "operations-users"
+ ],
+ "user0239@example.org": [
+  "operations-users"
+ ],
+ "user0240@example.org": [
+  "operations-users"
+ ],
+ "user0241@example.org": [
+  "engineering-users"
+ ],
+ "user0242@example.org": [
+  "engineering-users"
+ ],
+ "user0243@example.org": [
+  "engineering-users"
+ ],
+ "user0244@example.org": [
+  "engineering-users"
+ ],
+ "user0245@example.org": [
+  "engineering-users"
+ ],
+ "user0246@example.org": [
+  "finance-users"
+ ],
+ "user0247@example.org": [
+  "it-users"
+ ],
+ "user0248@example.org": [
+  "engineering-users"
+ ],
+ "user0249@example.org": [
+  "engineering-users"
+ ],
+ "user0250@example.org": [
+  "engineering-users"
+ ],
+ "user0251@example.org": [
+  "engineering-users"
+ ],
+ "user0252@example.org": [
+  "finance-users"
+ ],
+ "user0253@example.org": [
+  "finance-users"
+ ],
+ "user0254@example.org": [
+  "operations-users",
+  "engineering-users"
+ ],
+ "user0255@example.org": [
+  "engineering-users"
+ ],
+ "user0256@example.org": [
+  "it-users"
+ ],
+ "user0257@example.org": [
+  "engineering-users"
+ ],
+ "user0258@example.org": [
+  "operations-users"
+ ],
+ "user0259@example.org": [
+  "it-users"
+ ],
+ "user0260@example.org": [
+  "finance-users"
+ ],
+ "user0261@example.org": [
+  "engineering-users"
+ ],
+ "user0262@example.org": [
+  "finance-users"
+ ],
+ "user0263@example.org": [
+  "operations-users"
+ ],
+ "user0264@example.org": [
+  "finance-users"
+ ],
+ "user0265@example.org": [
+  "engineering-users"
+ ],
+ "user0266@example.org": [
+  "finance-users"
+ ],
+ "user0267@example.org": [
+  "finance-users"
+ ],
+ "user0268@example.org": [
+  "it-users"
+ ],
+ "user0269@example.org": [
+  "it-users"
+ ],
+ "user0270@example.org": [
+  "engineering-users"
+ ],
+ "user0271@example.org": [
+  "finance-users"
+ ],
+ "user0272@example.org": [
+  "finance-users"
+ ],
+ "user0273@example.org": [
+  "engineering-users"
+ ],
+ "user0274@example.org": [
+  "engineering-users"
+ ],
+ "user0275@example.org": [
+  "finance-users"
+ ],
+ "user0276@example.org": [
+  "finance-users"
+ ],
+ "user0277@example.org": [
+  "it-users",
+  "it-admins"
+ ],
+ "user0278@example.org": [
+  "operations-users"
+ ],
+ "user0279@example.org": [
+  "it-users"
+ ],
+ "user0280@example.org": [
+  "engineering-users"
+ ],
+ "user0281@example.org": [
+  "engineering-users"
+ ],
+ "user0282@example.org": [
+  "finance-users"
+ ],
+ "user0283@example.org": [
+  "operations-users"
+ ],
+ "user0284@example.org": [
+  "operations-users"
+ ],
+ "user0285@example.org": [
+  "operations-users"
+ ],
+ "user0286@example.org": [
+  "finance-users"
+ ],
+ "user0287@example.org": [
+  "it-users"
+ ],
+ "user0288@example.org": [
+  "finance-users"
+ ],
+ "user0289@example.org": [
+  "operations-users"
+ ],
+ "user0290@example.org": [
+  "operations-users"
+ ],
+ "user0291@example.org": [
+  "engineering-users",
+  "operations-users"
+ ],
+ "user0292@example.org": [
+  "it-users"
+ ],
+ "user0293@example.org": [
+  "finance-users"
+ ],
+ "user0294@example.org": [
+  "engineering-users"
+ ],
+ "user0295@example.org": [
+  "finance-users"
+ ],
+ "user0296@example.org": [
+  "engineering-users",
+  "it-users"
+ ],
+ "user0297@example.org": [
+  "finance-users"
+ ],
+ "user0298@example.org": [
+  "it-users"
+ ],
+ "user0299@example.org": [
+  "it-users"
+ ],
+ "user0300@example.org": [
+  "engineering-users"
+ ],
+ "user0301@example.org": [
+  "finance-users"
+ ],
+ "user0302@example.org": [
+  "it-users",
+  "operations-users"
+ ],
+ "user0303@example.org": [
+  "operations-users"
+ ],
+ "user0304@example.org": [
+  "engineering-users"
+ ],
+ "user0305@example.org": [
+  "engineering-users"
+ ],
+ "user0306@example.org": [
+  "operations-users"
+ ],
+ "user0307@example.org": [
+  "engineering-users"
+ ],
+ "user0308@example.org": [
+  "it-users"
+ ],
+ "user0309@example.org": [
+  "engineering-users"
+ ],
+ "user0310@example.org": [
+  "engineering-users"
+ ],
+ "user0311@example.org": [
+  "engineering-users"
+ ],
+ "user0312@example.org": [
+  "engineering-users"
+ ],
+ "user0313@example.org": [
+  "engineering-users"
+ ],
+ "user0314@example.org": [
+  "engineering-users"
+ ],
+ "user0315@example.org": [
+  "it-users"
+ ],
+ "user0316@example.org": [
+  "it-users"
+ ],
+ "user0317@example.org": [
+  "operations-users"
+ ],
+ "user0318@example.org": [
+  "it-users"
+ ],
+ "user0319@example.org": [
+  "finance-users"
+ ],
+ "user0320@example.org": [
+  "finance-users"
+ ],
+ "user0321@example.org": [
+  "finance-users"
+ ],
+ "user0322@example.org": [
+  "it-users",
+  "it-admins"
+ ],
+ "user0323@example.org": [
+  "finance-users"
+ ],
+ "user0324@example.org": [
+  "it-users"
+ ],
+ "user0325@example.org": [
+  "finance-users"
+ ],
+ "user0326@example.org": [
+  "operations-users"
+ ],
+ "user0327@example.org": [
+  "operations-users"
+ ],
+ "user0328@example.org": [
+  "operations-users"
+ ],
+ "user0329@example.org": [
+  "finance-users"
+ ],
+ "user0330@example.org": [
+  "engineering-users"
+ ],
+ "user0331@example.org": [
+  "operations-users"
+ ],
+ "user0332@example.org": [
+  "operations-users"
+ ],
+ "user0333@example.org": [
+  "operations-users"
+ ],
+ "user0334@example.org": [
+  "engineering-users"
+ ],
+ "user0335@example.org": [
+  "finance-users"
+ ],
+ "user0336@example.org": [
+  "it-users"
+ ],
+ "user0337@example.org": [
+  "it-users"
+ ],
+ "user0338@example.org": [
+  "operations-users"
+ ],
+ "user0339@example.org": [
+  "finance-users"
+ ],
+ "user0340@example.org": [
+  "engineering-users",
+  "it-users"
+ ],
+ "user0341@example.org": [
+  "operations-users"
+ ],
+ "user0342@example.org": [
+  "it-users"
+ ],
+ "user0343@example.org": [
+  "engineering-users"
+ ],
+ "user0344@example.org": [
+  "finance-users"
+ ],
+ "user0345@example.org": [
+  "it-users"
+ ],
+ "user0346@example.org": [
+  "engineering-users"
+ ],
+ "user0347@example.org": [
+  "operations-users"
+ ],
+ "user0348@example.org": [
+  "finance-users",
+  "it-users"
+ ],
+ "user0349@example.org": [
+  "it-users"
+ ],
+ "user0350@example.org": [
+  "finance-users"
+ ],
+ "user0351@example.org": [
+  "finance-users"
+ ],
+ "user0352@example.org": [
+  "it-users"
+ ],
+ "user0353@example.org": [
+  "engineering-users"
+ ],
+ "user0354@example.org": [
+  "finance-users"
+ ],
+ "user0355@example.org": [
+  "it-users"
+ ],
+ "user0356@example.org": [
+  "finance-users"
+ ],
+ "user0357@example.org": [
+  "finance-users"
+ ],
+ "user0358@example.org": [
+  "operations-users"
+ ],
+ "user0359@example.org": [
+  "operations-users"
+ ],
+ "user0360@example.org": [
+  "finance-users"
+ ],
+ "user0361@example.org": [
+  "operations-users"
+ ],
+ "user0362@example.org": [
+  "engineering-users"
+ ],
+ "user0363@example.org": [
+  "engineering-users"
+ ],
+ "user0364@example.org": [
+  "it-users"
+ ],
+ "user0365@example.org": [
+  "operations-users"
+ ],
+ "user0366@example.org": [
+  "it-users"
+ ],
+ "user0367@example.org": [
+  "operations-users"
+ ],
+ "user0368@example.org": [
+  "finance-users"
+ ],
+ "user0369@example.org": [
+  "it-users"
+ ],
+ "user0370@example.org": [
+  "operations-users"
+ ],
+ "user0371@example.org": [
+  "engineering-users"
+ ],
+ "user0372@example.org": [
+  "engineering-users"
+ ],
+ "user0373@example.org": [
+  "it-users",
+  "it-admins"
+ ],
+ "user0374@example.org": [
+  "it-users"
+ ],
+ "user0375@example.org": [
+  "finance-users"
+ ],
+ "user0376@example.org": [
+  "engineering-users"
+ ],
+ "user0377@example.org": [
+  "finance-users"
+ ],
+ "user0378@example.org": [
+  "engineering-users"
+ ],
+ "user0379@example.org": [
+  "finance-users"
+ ],
+ "user0380@example.org": [
+  "finance-users"
+ ],
+ "user0381@example.org": [
+  "finance-users"
+ ],
+ "user0382@example.org": [
+  "it-users"
+ ],
+ "user0383@example.org": [
+  "it-users"
+ ],
+ "user0384@example.org": [
+  "engineering-users"
+ ],
+ "user0385@example.org": [
+  "it-users"
+ ],
+ "user0386@example.org": [
+  "it-users"
+ ],
+ "user0387@example.org": [
+  "engineering-users"
+ ],
+ "user0388@example.org": [
+  "finance-users"
+ ],
+ "user0389@example.org": [
+  "it-users"
+ ],
+ "user0390@example.org": [
+  "engineering-users"
+ ],
+ "user0391@example.org": [
+  "operations-users"
+ ],
+ "user0392@example.org": [
+  "finance-users"
+ ],
+ "user0393@example.org": [
+  "operations-users"
+ ],
+ "user0394@example.org": [
+  "operations-users"
+ ],
+ "user0395@example.org": [
+  "engineering-users"
+ ],
+ "user0396@example.org": [
+  "engineering-users"
+ ],
+ "user0397@example.org": [
+  "it-users"
+ ],
+ "user0398@example.org": [
+  "engineering-users"
+ ],
+ "user0399@example.org": [
+  "operations-users"
+ ],
+ "user0400@example.org": [
+  "engineering-users"
+ ],
+ "user0401@example.org": [
+  "it-users"
+ ],
+ "user0402@example.org": [
+  "engineering-users"
+ ],
+ "user0403@example.org": [
+  "it-users"
+ ],
+ "user0404@example.org": [
+  "finance-users"
+ ],
+ "user0405@example.org": [
+  "operations-users"
+ ],
+ "user0406@example.org": [
+  "engineering-users"
+ ],
+ "user0407@example.org": [
+  "operations-users"
+ ],
+ "user0408@example.org": [
+  "finance-users"
+ ],
+ "user0409@example.org": [
+  "engineering-users"
+ ],
+ "user0410@example.org": [
+  "operations-users"
+ ],
+ "user0411@example.org": [
+  "it-users"
+ ],
+ "user0412@example.org": [
+  "it-users"
+ ],
+ "user0413@example.org": [
+  "it-users"
+ ],
+ "user0414@example.org": [
+  "operations-users"
+ ],
+ "user0415@example.org": [
+  "engineering-users"
+ ],
+ "user0416@example.org": [
+  "it-users"
+ ],
+ "user0417@example.org": [
+  "finance-users"
+ ],
+ "user0418@example.org": [
+  "operations-users"
+ ],
+ "user0419@example.org": [
+  "engineering-users"
+ ],
+ "user0420@example.org": [
+  "finance-users"
+ ],
+ "user0421@example.org": [
+  "it-users"
+ ],
+ "user0422@example.org": [
+  "engineering-users"
+ ],
+ "user0423@example.org": [
+  "it-users"
+ ],
+ "user0424@example.org": [
+  "engineering-users"
+ ],
+ "user0425@example.org": [
+  "it-users"
+ ],
+ "user0426@example.org": [
+  "it-users"
+ ],
+ "user0427@example.org": [
+  "it-users"
+ ],
+ "user0428@example.org": [
+  "it-users"
+ ],
+ "user0429@example.org": [
+  "it-users"
+ ],
+ "user0430@example.org": [
+  "it-users"
+ ],
+ "user0431@example.org": [
+  "operations-users"
+ ],
+ "user0432@example.org": [
+  "finance-users"
+ ],
+ "user0433@example.org": [
+  "engineering-users"
+ ],
+ "user0434@example.org": [
+  "engineering-users"
+ ],
+ "user0435@example.org": [
+  "engineering-users"
+ ],
+ "user0436@example.org": [
+  "engineering-users"
+ ],
+ "user0437@example.org": [
+  "engineering-users"
+ ],
+ "user0438@example.org": [
+  "operations-users"
+ ],
+ "user0439@example.org": [
+  "operations-users"
+ ],
+ "user0440@example.org": [
+  "it-users",
+  "engineering-users"
+ ],
+ "user0441@example.org": [
+  "finance-users"
+ ],
+ "user0442@example.org": [
+  "finance-users"
+ ],
+ "user0443@example.org": [
+  "operations-users"
+ ],
+ "user0444@example.org": [
+  "it-users"
+ ],
+ "user0445@example.org": [
+  "it-users"
+ ],
+ "user0446@example.org": [
+  "engineering-users"
+ ],
+ "user0447@example.org": [
+  "it-users"
+ ],
+ "user0448@example.org": [
+  "finance-users"
+ ],
+ "user0449@example.org": [
+  "it-users",
+  "it-admins"
+ ],
+ "user0450@example.org": [
+  "it-users"
+ ],
+ "user0451@example.org": [
+  "engineering-users"
+ ],
+ "user0452@example.org": [
+  "operations-users"
+ ],
+ "user0453@example.org": [
+  "operations-users"
+ ],
+ "user0454@example.org": [
+  "it-users"
+ ],
+ "user0455@example.org": [
+  "engineering-users"
+ ],
+ "user0456@example.org": [
+  "operations-users"
+ ],
+ "user0457@example.org": [
+  "finance-users"
+ ],
+ "user0458@example.org": [
+  "it-users"
+ ],
+ "user0459@example.org": [
+  "operations-users"
+ ],
+ "user0460@example.org": [
+  "engineering-users"
+ ],
+ "user0461@example.org": [
+  "engineering-users"
+ ],
+ "user0462@example.org": [
+  "finance-users"
+ ],
+ "user0463@example.org": [
+  "engineering-users"
+ ],
+ "user0464@example.org": [
+  "finance-users"
+ ],
+ "user0465@example.org": [
+  "engineering-users"
+ ],
+ "user0466@example.org": [
+  "it-users"
+ ],
+ "user0467@example.org": [
+  "it-users"
+ ],
+ "user0468@example.org": [
+  "finance-users"
+ ],
+ "user0469@example.org": [
+  "operations-users"
+ ],
+ "user0470@example.org": [
+  "engineering-users"
+ ],
+ "user0471@example.org": [
+  "operations-users"
+ ],
+ "user0472@example.org": [
+  "operations-users"
+ ],
+ "user0473@example.org": [
+  "engineering-users"
+ ],
+ "user0474@example.org": [
+  "finance-users"
+ ],
+ "user0475@example.org": [
+  "operations-users"
+ ],
+ "user0476@example.org": [
+  "finance-users"
+ ],
+ "user0477@example.org": [
+  "engineering-users"
+ ],
+ "user0478@example.org": [
+  "it-users"
+ ],
+ "user0479@example.org": [
+  "engineering-users"
+ ],
+ "user0480@example.org": [
+  "finance-users"
+ ],
+ "user0481@example.org": [
+  "finance-users",
+  "engineering-users"
+ ],
+ "user0482@example.org": [
+  "engineering-users"
+ ],
+ "user0483@example.org": [
+  "it-users"
+ ],
+ "user0484@example.org": [
+  "operations-users"
+ ],
+ "user0485@example.org": [
+  "operations-users"
+ ],
+ "user0486@example.org": [
+  "it-users"
+ ],
+ "user0487@example.org": [
+  "finance-users"
+ ],
+ "user0488@example.org": [
+  "operations-users"
+ ],
+ "user0489@example.org": [
+  "operations-users"
+ ],
+ "user0490@example.org": [
+  "engineering-users"
+ ],
+ "user0491@example.org": [
+  "operations-users"
+ ],
+ "user0492@example.org": [
+  "operations-users"
+ ],
+ "user0493@example.org": [
+  "engineering-users"
+ ],
+ "user0494@example.org": [
+  "operations-users"
+ ],
+ "user0495@example.org": [
+  "operations-users"
+ ],
+ "user0496@example.org": [
+  "engineering-users"
+ ],
+ "user0497@example.org": [
+  "it-users"
+ ],
+ "user0498@example.org": [
+  "finance-users"
+ ],
+ "user0499@example.org": [
+  "finance-users"
+ ],
+ "contractor00@example.org": [
+  "engineering-users"
+ ],
+ "contractor01@example.org": [
+  "engineering-users"
+ ],
+ "contractor02@example.org": [
+  "engineering-users"
+ ],
+ "contractor03@example.org": [
+  "engineering-users"
+ ],
+ "contractor04@example.org": [
+  "engineering-users"
+ ]
+}

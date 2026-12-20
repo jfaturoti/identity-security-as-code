@@ -1,0 +1,4060 @@
+[
+ {
+  "upn": "user0000@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 26,
+  "privileged_roles": [],
+  "hr_id": "10000"
+ },
+ {
+  "upn": "user0001@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 2,
+  "privileged_roles": [],
+  "hr_id": "10001"
+ },
+ {
+  "upn": "user0002@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 18,
+  "privileged_roles": [],
+  "hr_id": "10002"
+ },
+ {
+  "upn": "user0003@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 7,
+  "privileged_roles": [],
+  "hr_id": "10003"
+ },
+ {
+  "upn": "user0004@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 17,
+  "privileged_roles": [],
+  "hr_id": "10004"
+ },
+ {
+  "upn": "user0005@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 2,
+  "privileged_roles": [],
+  "hr_id": "10005"
+ },
+ {
+  "upn": "user0006@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 10,
+  "privileged_roles": [],
+  "hr_id": "10006"
+ },
+ {
+  "upn": "user0007@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 7,
+  "privileged_roles": [],
+  "hr_id": "10007"
+ },
+ {
+  "upn": "user0008@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 9,
+  "privileged_roles": [],
+  "hr_id": "10008"
+ },
+ {
+  "upn": "user0009@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 15,
+  "privileged_roles": [],
+  "hr_id": "10009"
+ },
+ {
+  "upn": "user0010@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 28,
+  "privileged_roles": [],
+  "hr_id": "10010"
+ },
+ {
+  "upn": "user0011@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 26,
+  "privileged_roles": [],
+  "hr_id": "10011"
+ },
+ {
+  "upn": "user0012@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 20,
+  "privileged_roles": [],
+  "hr_id": "10012"
+ },
+ {
+  "upn": "user0013@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 30,
+  "privileged_roles": [],
+  "hr_id": "10013"
+ },
+ {
+  "upn": "user0014@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 9,
+  "privileged_roles": [],
+  "hr_id": "10014"
+ },
+ {
+  "upn": "user0015@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 17,
+  "privileged_roles": [],
+  "hr_id": "10015"
+ },
+ {
+  "upn": "user0016@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 12,
+  "privileged_roles": [],
+  "hr_id": "10016"
+ },
+ {
+  "upn": "user0017@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 15,
+  "privileged_roles": [],
+  "hr_id": "10017"
+ },
+ {
+  "upn": "user0018@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 19,
+  "privileged_roles": [],
+  "hr_id": "10018"
+ },
+ {
+  "upn": "user0019@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 30,
+  "privileged_roles": [],
+  "hr_id": "10019"
+ },
+ {
+  "upn": "user0020@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 1,
+  "privileged_roles": [],
+  "hr_id": "10020"
+ },
+ {
+  "upn": "user0021@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 1,
+  "privileged_roles": [],
+  "hr_id": "10021"
+ },
+ {
+  "upn": "user0022@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 197,
+  "privileged_roles": [],
+  "hr_id": "10022"
+ },
+ {
+  "upn": "user0023@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 3,
+  "privileged_roles": [],
+  "hr_id": "10023"
+ },
+ {
+  "upn": "user0024@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 8,
+  "privileged_roles": [],
+  "hr_id": "10024"
+ },
+ {
+  "upn": "user0025@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 4,
+  "privileged_roles": [],
+  "hr_id": "10025"
+ },
+ {
+  "upn": "user0026@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 8,
+  "privileged_roles": [],
+  "hr_id": "10026"
+ },
+ {
+  "upn": "user0027@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 205,
+  "privileged_roles": [],
+  "hr_id": "10027"
+ },
+ {
+  "upn": "user0028@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 23,
+  "privileged_roles": [],
+  "hr_id": "10028"
+ },
+ {
+  "upn": "user0029@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 15,
+  "privileged_roles": [],
+  "hr_id": "10029"
+ },
+ {
+  "upn": "user0030@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 30,
+  "privileged_roles": [],
+  "hr_id": "10030"
+ },
+ {
+  "upn": "user0031@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 15,
+  "privileged_roles": [],
+  "hr_id": "10031"
+ },
+ {
+  "upn": "user0032@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 29,
+  "privileged_roles": [
+   "User Administrator"
+  ],
+  "hr_id": "10032"
+ },
+ {
+  "upn": "user0033@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 2,
+  "privileged_roles": [],
+  "hr_id": "10033"
+ },
+ {
+  "upn": "user0034@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 4,
+  "privileged_roles": [],
+  "hr_id": "10034"
+ },
+ {
+  "upn": "user0035@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 26,
+  "privileged_roles": [],
+  "hr_id": "10035"
+ },
+ {
+  "upn": "user0036@example.org",
+  "enabled": true,
+  "mfa_registered": false,
+  "last_sign_in_days": 25,
+  "privileged_roles": [],
+  "hr_id": "10036"
+ },
+ {
+  "upn": "user0037@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 26,
+  "privileged_roles": [],
+  "hr_id": "10037"
+ },
+ {
+  "upn": "user0038@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 17,
+  "privileged_roles": [],
+  "hr_id": "10038"
+ },
+ {
+  "upn": "user0039@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 16,
+  "privileged_roles": [],
+  "hr_id": "10039"
+ },
+ {
+  "upn": "user0040@example.org",
+  "enabled": true,
+  "mfa_registered": false,
+  "last_sign_in_days": 184,
+  "privileged_roles": [],
+  "hr_id": "10040"
+ },
+ {
+  "upn": "user0041@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 3,
+  "privileged_roles": [],
+  "hr_id": "10041"
+ },
+ {
+  "upn": "user0042@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 17,
+  "privileged_roles": [],
+  "hr_id": "10042"
+ },
+ {
+  "upn": "user0043@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 17,
+  "privileged_roles": [],
+  "hr_id": "10043"
+ },
+ {
+  "upn": "user0044@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 17,
+  "privileged_roles": [],
+  "hr_id": "10044"
+ },
+ {
+  "upn": "user0045@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 14,
+  "privileged_roles": [],
+  "hr_id": "10045"
+ },
+ {
+  "upn": "user0046@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 13,
+  "privileged_roles": [],
+  "hr_id": "10046"
+ },
+ {
+  "upn": "user0047@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 22,
+  "privileged_roles": [],
+  "hr_id": "10047"
+ },
+ {
+  "upn": "user0048@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 30,
+  "privileged_roles": [],
+  "hr_id": "10048"
+ },
+ {
+  "upn": "user0049@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 5,
+  "privileged_roles": [],
+  "hr_id": "10049"
+ },
+ {
+  "upn": "user0050@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 23,
+  "privileged_roles": [],
+  "hr_id": "10050"
+ },
+ {
+  "upn": "user0051@example.org",
+  "enabled": true,
+  "mfa_registered": false,
+  "last_sign_in_days": 355,
+  "privileged_roles": [],
+  "hr_id": "10051"
+ },
+ {
+  "upn": "user0052@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 7,
+  "privileged_roles": [],
+  "hr_id": "10052"
+ },
+ {
+  "upn": "user0053@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 24,
+  "privileged_roles": [],
+  "hr_id": "10053"
+ },
+ {
+  "upn": "user0054@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 15,
+  "privileged_roles": [],
+  "hr_id": "10054"
+ },
+ {
+  "upn": "user0055@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 30,
+  "privileged_roles": [],
+  "hr_id": "10055"
+ },
+ {
+  "upn": "user0056@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 8,
+  "privileged_roles": [],
+  "hr_id": "10056"
+ },
+ {
+  "upn": "user0057@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 4,
+  "privileged_roles": [],
+  "hr_id": "10057"
+ },
+ {
+  "upn": "user0058@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 5,
+  "privileged_roles": [],
+  "hr_id": "10058"
+ },
+ {
+  "upn": "user0059@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 5,
+  "privileged_roles": [],
+  "hr_id": "10059"
+ },
+ {
+  "upn": "user0060@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 6,
+  "privileged_roles": [
+   "User Administrator"
+  ],
+  "hr_id": "10060"
+ },
+ {
+  "upn": "user0061@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 13,
+  "privileged_roles": [],
+  "hr_id": "10061"
+ },
+ {
+  "upn": "user0062@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 6,
+  "privileged_roles": [],
+  "hr_id": "10062"
+ },
+ {
+  "upn": "user0063@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 1,
+  "privileged_roles": [],
+  "hr_id": "10063"
+ },
+ {
+  "upn": "user0064@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 12,
+  "privileged_roles": [
+   "User Administrator"
+  ],
+  "hr_id": "10064"
+ },
+ {
+  "upn": "user0065@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 0,
+  "privileged_roles": [],
+  "hr_id": "10065"
+ },
+ {
+  "upn": "user0066@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 11,
+  "privileged_roles": [],
+  "hr_id": "10066"
+ },
+ {
+  "upn": "user0067@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 6,
+  "privileged_roles": [],
+  "hr_id": "10067"
+ },
+ {
+  "upn": "user0068@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 12,
+  "privileged_roles": [],
+  "hr_id": "10068"
+ },
+ {
+  "upn": "user0069@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 170,
+  "privileged_roles": [],
+  "hr_id": "10069"
+ },
+ {
+  "upn": "user0070@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 19,
+  "privileged_roles": [],
+  "hr_id": "10070"
+ },
+ {
+  "upn": "user0071@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 4,
+  "privileged_roles": [],
+  "hr_id": "10071"
+ },
+ {
+  "upn": "user0072@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 28,
+  "privileged_roles": [],
+  "hr_id": "10072"
+ },
+ {
+  "upn": "user0073@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 12,
+  "privileged_roles": [],
+  "hr_id": "10073"
+ },
+ {
+  "upn": "user0074@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 15,
+  "privileged_roles": [],
+  "hr_id": "10074"
+ },
+ {
+  "upn": "user0075@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 17,
+  "privileged_roles": [],
+  "hr_id": "10075"
+ },
+ {
+  "upn": "user0076@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 8,
+  "privileged_roles": [],
+  "hr_id": "10076"
+ },
+ {
+  "upn": "user0077@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 15,
+  "privileged_roles": [],
+  "hr_id": "10077"
+ },
+ {
+  "upn": "user0078@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 246,
+  "privileged_roles": [],
+  "hr_id": "10078"
+ },
+ {
+  "upn": "user0079@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 21,
+  "privileged_roles": [],
+  "hr_id": "10079"
+ },
+ {
+  "upn": "user0080@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 24,
+  "privileged_roles": [],
+  "hr_id": "10080"
+ },
+ {
+  "upn": "user0081@example.org",
+  "enabled": true,
+  "mfa_registered": false,
+  "last_sign_in_days": 14,
+  "privileged_roles": [],
+  "hr_id": "10081"
+ },
+ {
+  "upn": "user0082@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 29,
+  "privileged_roles": [],
+  "hr_id": "10082"
+ },
+ {
+  "upn": "user0083@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 158,
+  "privileged_roles": [],
+  "hr_id": "10083"
+ },
+ {
+  "upn": "user0084@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 28,
+  "privileged_roles": [],
+  "hr_id": "10084"
+ },
+ {
+  "upn": "user0085@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 12,
+  "privileged_roles": [],
+  "hr_id": "10085"
+ },
+ {
+  "upn": "user0086@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 0,
+  "privileged_roles": [],
+  "hr_id": "10086"
+ },
+ {
+  "upn": "user0087@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 0,
+  "privileged_roles": [],
+  "hr_id": "10087"
+ },
+ {
+  "upn": "user0088@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 2,
+  "privileged_roles": [],
+  "hr_id": "10088"
+ },
+ {
+  "upn": "user0089@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 21,
+  "privileged_roles": [],
+  "hr_id": "10089"
+ },
+ {
+  "upn": "user0090@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 25,
+  "privileged_roles": [],
+  "hr_id": "10090"
+ },
+ {
+  "upn": "user0091@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 17,
+  "privileged_roles": [],
+  "hr_id": "10091"
+ },
+ {
+  "upn": "user0092@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 20,
+  "privileged_roles": [],
+  "hr_id": "10092"
+ },
+ {
+  "upn": "user0093@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 9,
+  "privileged_roles": [],
+  "hr_id": "10093"
+ },
+ {
+  "upn": "user0094@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 21,
+  "privileged_roles": [],
+  "hr_id": "10094"
+ },
+ {
+  "upn": "user0095@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 25,
+  "privileged_roles": [],
+  "hr_id": "10095"
+ },
+ {
+  "upn": "user0096@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 6,
+  "privileged_roles": [],
+  "hr_id": "10096"
+ },
+ {
+  "upn": "user0097@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 25,
+  "privileged_roles": [],
+  "hr_id": "10097"
+ },
+ {
+  "upn": "user0098@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 6,
+  "privileged_roles": [],
+  "hr_id": "10098"
+ },
+ {
+  "upn": "user0099@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 11,
+  "privileged_roles": [],
+  "hr_id": "10099"
+ },
+ {
+  "upn": "user0100@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 12,
+  "privileged_roles": [],
+  "hr_id": "10100"
+ },
+ {
+  "upn": "user0101@example.org",
+  "enabled": true,
+  "mfa_registered": false,
+  "last_sign_in_days": 1,
+  "privileged_roles": [],
+  "hr_id": "10101"
+ },
+ {
+  "upn": "user0102@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 29,
+  "privileged_roles": [],
+  "hr_id": "10102"
+ },
+ {
+  "upn": "user0103@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 4,
+  "privileged_roles": [],
+  "hr_id": "10103"
+ },
+ {
+  "upn": "user0104@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 0,
+  "privileged_roles": [],
+  "hr_id": "10104"
+ },
+ {
+  "upn": "user0105@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 4,
+  "privileged_roles": [],
+  "hr_id": "10105"
+ },
+ {
+  "upn": "user0106@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 30,
+  "privileged_roles": [],
+  "hr_id": "10106"
+ },
+ {
+  "upn": "user0107@example.org",
+  "enabled": true,
+  "mfa_registered": false,
+  "last_sign_in_days": 17,
+  "privileged_roles": [],
+  "hr_id": "10107"
+ },
+ {
+  "upn": "user0108@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 7,
+  "privileged_roles": [],
+  "hr_id": "10108"
+ },
+ {
+  "upn": "user0109@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 0,
+  "privileged_roles": [],
+  "hr_id": "10109"
+ },
+ {
+  "upn": "user0110@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 13,
+  "privileged_roles": [],
+  "hr_id": "10110"
+ },
+ {
+  "upn": "user0111@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 0,
+  "privileged_roles": [],
+  "hr_id": "10111"
+ },
+ {
+  "upn": "user0112@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 26,
+  "privileged_roles": [],
+  "hr_id": "10112"
+ },
+ {
+  "upn": "user0113@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 15,
+  "privileged_roles": [],
+  "hr_id": "10113"
+ },
+ {
+  "upn": "user0114@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 12,
+  "privileged_roles": [],
+  "hr_id": "10114"
+ },
+ {
+  "upn": "user0115@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 5,
+  "privileged_roles": [],
+  "hr_id": "10115"
+ },
+ {
+  "upn": "user0116@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 10,
+  "privileged_roles": [],
+  "hr_id": "10116"
+ },
+ {
+  "upn": "user0117@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 12,
+  "privileged_roles": [],
+  "hr_id": "10117"
+ },
+ {
+  "upn": "user0118@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 11,
+  "privileged_roles": [],
+  "hr_id": "10118"
+ },
+ {
+  "upn": "user0119@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 9,
+  "privileged_roles": [],
+  "hr_id": "10119"
+ },
+ {
+  "upn": "user0120@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 14,
+  "privileged_roles": [],
+  "hr_id": "10120"
+ },
+ {
+  "upn": "user0121@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 25,
+  "privileged_roles": [],
+  "hr_id": "10121"
+ },
+ {
+  "upn": "user0122@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 8,
+  "privileged_roles": [],
+  "hr_id": "10122"
+ },
+ {
+  "upn": "user0123@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 1,
+  "privileged_roles": [],
+  "hr_id": "10123"
+ },
+ {
+  "upn": "user0124@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 20,
+  "privileged_roles": [],
+  "hr_id": "10124"
+ },
+ {
+  "upn": "user0125@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 30,
+  "privileged_roles": [],
+  "hr_id": "10125"
+ },
+ {
+  "upn": "user0126@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 0,
+  "privileged_roles": [],
+  "hr_id": "10126"
+ },
+ {
+  "upn": "user0127@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 19,
+  "privileged_roles": [],
+  "hr_id": "10127"
+ },
+ {
+  "upn": "user0128@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 1,
+  "privileged_roles": [],
+  "hr_id": "10128"
+ },
+ {
+  "upn": "user0129@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 226,
+  "privileged_roles": [],
+  "hr_id": "10129"
+ },
+ {
+  "upn": "user0130@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 14,
+  "privileged_roles": [],
+  "hr_id": "10130"
+ },
+ {
+  "upn": "user0131@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 23,
+  "privileged_roles": [],
+  "hr_id": "10131"
+ },
+ {
+  "upn": "user0132@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 23,
+  "privileged_roles": [],
+  "hr_id": "10132"
+ },
+ {
+  "upn": "user0133@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 28,
+  "privileged_roles": [],
+  "hr_id": "10133"
+ },
+ {
+  "upn": "user0134@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 16,
+  "privileged_roles": [],
+  "hr_id": "10134"
+ },
+ {
+  "upn": "user0135@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 26,
+  "privileged_roles": [],
+  "hr_id": "10135"
+ },
+ {
+  "upn": "user0136@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 188,
+  "privileged_roles": [],
+  "hr_id": "10136"
+ },
+ {
+  "upn": "user0137@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 27,
+  "privileged_roles": [],
+  "hr_id": "10137"
+ },
+ {
+  "upn": "user0138@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 19,
+  "privileged_roles": [],
+  "hr_id": "10138"
+ },
+ {
+  "upn": "user0139@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 19,
+  "privileged_roles": [],
+  "hr_id": "10139"
+ },
+ {
+  "upn": "user0140@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 9,
+  "privileged_roles": [],
+  "hr_id": "10140"
+ },
+ {
+  "upn": "user0141@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 3,
+  "privileged_roles": [],
+  "hr_id": "10141"
+ },
+ {
+  "upn": "user0142@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 8,
+  "privileged_roles": [],
+  "hr_id": "10142"
+ },
+ {
+  "upn": "user0143@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 18,
+  "privileged_roles": [],
+  "hr_id": "10143"
+ },
+ {
+  "upn": "user0144@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 30,
+  "privileged_roles": [],
+  "hr_id": "10144"
+ },
+ {
+  "upn": "user0145@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 18,
+  "privileged_roles": [],
+  "hr_id": "10145"
+ },
+ {
+  "upn": "user0146@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 20,
+  "privileged_roles": [],
+  "hr_id": "10146"
+ },
+ {
+  "upn": "user0147@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 5,
+  "privileged_roles": [],
+  "hr_id": "10147"
+ },
+ {
+  "upn": "user0148@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 25,
+  "privileged_roles": [],
+  "hr_id": "10148"
+ },
+ {
+  "upn": "user0149@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 1,
+  "privileged_roles": [],
+  "hr_id": "10149"
+ },
+ {
+  "upn": "user0150@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 298,
+  "privileged_roles": [],
+  "hr_id": "10150"
+ },
+ {
+  "upn": "user0151@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 12,
+  "privileged_roles": [],
+  "hr_id": "10151"
+ },
+ {
+  "upn": "user0152@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 26,
+  "privileged_roles": [],
+  "hr_id": "10152"
+ },
+ {
+  "upn": "user0153@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 12,
+  "privileged_roles": [],
+  "hr_id": "10153"
+ },
+ {
+  "upn": "user0154@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 12,
+  "privileged_roles": [],
+  "hr_id": "10154"
+ },
+ {
+  "upn": "user0155@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 15,
+  "privileged_roles": [],
+  "hr_id": "10155"
+ },
+ {
+  "upn": "user0156@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 12,
+  "privileged_roles": [],
+  "hr_id": "10156"
+ },
+ {
+  "upn": "user0157@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 16,
+  "privileged_roles": [],
+  "hr_id": "10157"
+ },
+ {
+  "upn": "user0158@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 24,
+  "privileged_roles": [],
+  "hr_id": "10158"
+ },
+ {
+  "upn": "user0159@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 124,
+  "privileged_roles": [],
+  "hr_id": "10159"
+ },
+ {
+  "upn": "user0160@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 15,
+  "privileged_roles": [],
+  "hr_id": "10160"
+ },
+ {
+  "upn": "user0161@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 24,
+  "privileged_roles": [],
+  "hr_id": "10161"
+ },
+ {
+  "upn": "user0162@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 30,
+  "privileged_roles": [],
+  "hr_id": "10162"
+ },
+ {
+  "upn": "user0163@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 5,
+  "privileged_roles": [],
+  "hr_id": "10163"
+ },
+ {
+  "upn": "user0164@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 25,
+  "privileged_roles": [],
+  "hr_id": "10164"
+ },
+ {
+  "upn": "user0165@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 27,
+  "privileged_roles": [],
+  "hr_id": "10165"
+ },
+ {
+  "upn": "user0166@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 27,
+  "privileged_roles": [],
+  "hr_id": "10166"
+ },
+ {
+  "upn": "user0167@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 14,
+  "privileged_roles": [],
+  "hr_id": "10167"
+ },
+ {
+  "upn": "user0168@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 9,
+  "privileged_roles": [],
+  "hr_id": "10168"
+ },
+ {
+  "upn": "user0169@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 20,
+  "privileged_roles": [],
+  "hr_id": "10169"
+ },
+ {
+  "upn": "user0170@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 20,
+  "privileged_roles": [],
+  "hr_id": "10170"
+ },
+ {
+  "upn": "user0171@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 13,
+  "privileged_roles": [],
+  "hr_id": "10171"
+ },
+ {
+  "upn": "user0172@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 5,
+  "privileged_roles": [],
+  "hr_id": "10172"
+ },
+ {
+  "upn": "user0173@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 2,
+  "privileged_roles": [],
+  "hr_id": "10173"
+ },
+ {
+  "upn": "user0174@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 270,
+  "privileged_roles": [
+   "User Administrator"
+  ],
+  "hr_id": "10174"
+ },
+ {
+  "upn": "user0175@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 15,
+  "privileged_roles": [],
+  "hr_id": "10175"
+ },
+ {
+  "upn": "user0176@example.org",
+  "enabled": true,
+  "mfa_registered": false,
+  "last_sign_in_days": 5,
+  "privileged_roles": [],
+  "hr_id": "10176"
+ },
+ {
+  "upn": "user0177@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 30,
+  "privileged_roles": [],
+  "hr_id": "10177"
+ },
+ {
+  "upn": "user0178@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 9,
+  "privileged_roles": [],
+  "hr_id": "10178"
+ },
+ {
+  "upn": "user0179@example.org",
+  "enabled": true,
+  "mfa_registered": false,
+  "last_sign_in_days": 27,
+  "privileged_roles": [],
+  "hr_id": "10179"
+ },
+ {
+  "upn": "user0180@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 8,
+  "privileged_roles": [],
+  "hr_id": "10180"
+ },
+ {
+  "upn": "user0181@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 13,
+  "privileged_roles": [],
+  "hr_id": "10181"
+ },
+ {
+  "upn": "user0182@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 5,
+  "privileged_roles": [],
+  "hr_id": "10182"
+ },
+ {
+  "upn": "user0183@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 10,
+  "privileged_roles": [],
+  "hr_id": "10183"
+ },
+ {
+  "upn": "user0184@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 29,
+  "privileged_roles": [],
+  "hr_id": "10184"
+ },
+ {
+  "upn": "user0185@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 23,
+  "privileged_roles": [],
+  "hr_id": "10185"
+ },
+ {
+  "upn": "user0186@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 18,
+  "privileged_roles": [],
+  "hr_id": "10186"
+ },
+ {
+  "upn": "user0187@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 11,
+  "privileged_roles": [],
+  "hr_id": "10187"
+ },
+ {
+  "upn": "user0188@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 22,
+  "privileged_roles": [],
+  "hr_id": "10188"
+ },
+ {
+  "upn": "user0189@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 21,
+  "privileged_roles": [],
+  "hr_id": "10189"
+ },
+ {
+  "upn": "user0190@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 30,
+  "privileged_roles": [],
+  "hr_id": "10190"
+ },
+ {
+  "upn": "user0191@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 6,
+  "privileged_roles": [],
+  "hr_id": "10191"
+ },
+ {
+  "upn": "user0192@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 22,
+  "privileged_roles": [],
+  "hr_id": "10192"
+ },
+ {
+  "upn": "user0193@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 0,
+  "privileged_roles": [],
+  "hr_id": "10193"
+ },
+ {
+  "upn": "user0194@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 17,
+  "privileged_roles": [],
+  "hr_id": "10194"
+ },
+ {
+  "upn": "user0195@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 13,
+  "privileged_roles": [],
+  "hr_id": "10195"
+ },
+ {
+  "upn": "user0196@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 15,
+  "privileged_roles": [],
+  "hr_id": "10196"
+ },
+ {
+  "upn": "user0197@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 30,
+  "privileged_roles": [],
+  "hr_id": "10197"
+ },
+ {
+  "upn": "user0198@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 17,
+  "privileged_roles": [],
+  "hr_id": "10198"
+ },
+ {
+  "upn": "user0199@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 23,
+  "privileged_roles": [],
+  "hr_id": "10199"
+ },
+ {
+  "upn": "user0200@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 13,
+  "privileged_roles": [],
+  "hr_id": "10200"
+ },
+ {
+  "upn": "user0201@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 19,
+  "privileged_roles": [],
+  "hr_id": "10201"
+ },
+ {
+  "upn": "user0202@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 17,
+  "privileged_roles": [],
+  "hr_id": "10202"
+ },
+ {
+  "upn": "user0203@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 28,
+  "privileged_roles": [],
+  "hr_id": "10203"
+ },
+ {
+  "upn": "user0204@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 23,
+  "privileged_roles": [],
+  "hr_id": "10204"
+ },
+ {
+  "upn": "user0205@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 30,
+  "privileged_roles": [],
+  "hr_id": "10205"
+ },
+ {
+  "upn": "user0206@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 4,
+  "privileged_roles": [],
+  "hr_id": "10206"
+ },
+ {
+  "upn": "user0207@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 8,
+  "privileged_roles": [],
+  "hr_id": "10207"
+ },
+ {
+  "upn": "user0208@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 22,
+  "privileged_roles": [],
+  "hr_id": "10208"
+ },
+ {
+  "upn": "user0209@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 12,
+  "privileged_roles": [],
+  "hr_id": "10209"
+ },
+ {
+  "upn": "user0210@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 20,
+  "privileged_roles": [],
+  "hr_id": "10210"
+ },
+ {
+  "upn": "user0211@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 14,
+  "privileged_roles": [],
+  "hr_id": "10211"
+ },
+ {
+  "upn": "user0212@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 12,
+  "privileged_roles": [],
+  "hr_id": "10212"
+ },
+ {
+  "upn": "user0213@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 13,
+  "privileged_roles": [],
+  "hr_id": "10213"
+ },
+ {
+  "upn": "user0214@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 3,
+  "privileged_roles": [],
+  "hr_id": "10214"
+ },
+ {
+  "upn": "user0215@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 6,
+  "privileged_roles": [],
+  "hr_id": "10215"
+ },
+ {
+  "upn": "user0216@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 16,
+  "privileged_roles": [],
+  "hr_id": "10216"
+ },
+ {
+  "upn": "user0217@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 21,
+  "privileged_roles": [],
+  "hr_id": "10217"
+ },
+ {
+  "upn": "user0218@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 20,
+  "privileged_roles": [],
+  "hr_id": "10218"
+ },
+ {
+  "upn": "user0219@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 29,
+  "privileged_roles": [],
+  "hr_id": "10219"
+ },
+ {
+  "upn": "user0220@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 30,
+  "privileged_roles": [],
+  "hr_id": "10220"
+ },
+ {
+  "upn": "user0221@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 29,
+  "privileged_roles": [],
+  "hr_id": "10221"
+ },
+ {
+  "upn": "user0222@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 21,
+  "privileged_roles": [],
+  "hr_id": "10222"
+ },
+ {
+  "upn": "user0223@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 25,
+  "privileged_roles": [],
+  "hr_id": "10223"
+ },
+ {
+  "upn": "user0224@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 25,
+  "privileged_roles": [],
+  "hr_id": "10224"
+ },
+ {
+  "upn": "user0225@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 2,
+  "privileged_roles": [],
+  "hr_id": "10225"
+ },
+ {
+  "upn": "user0226@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 28,
+  "privileged_roles": [],
+  "hr_id": "10226"
+ },
+ {
+  "upn": "user0227@example.org",
+  "enabled": true,
+  "mfa_registered": false,
+  "last_sign_in_days": 30,
+  "privileged_roles": [
+   "User Administrator"
+  ],
+  "hr_id": "10227"
+ },
+ {
+  "upn": "user0228@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 5,
+  "privileged_roles": [],
+  "hr_id": "10228"
+ },
+ {
+  "upn": "user0229@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 5,
+  "privileged_roles": [],
+  "hr_id": "10229"
+ },
+ {
+  "upn": "user0230@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 23,
+  "privileged_roles": [],
+  "hr_id": "10230"
+ },
+ {
+  "upn": "user0231@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 17,
+  "privileged_roles": [],
+  "hr_id": "10231"
+ },
+ {
+  "upn": "user0232@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 367,
+  "privileged_roles": [],
+  "hr_id": "10232"
+ },
+ {
+  "upn": "user0233@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 22,
+  "privileged_roles": [],
+  "hr_id": "10233"
+ },
+ {
+  "upn": "user0234@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 30,
+  "privileged_roles": [],
+  "hr_id": "10234"
+ },
+ {
+  "upn": "user0235@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 23,
+  "privileged_roles": [],
+  "hr_id": "10235"
+ },
+ {
+  "upn": "user0236@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 6,
+  "privileged_roles": [],
+  "hr_id": "10236"
+ },
+ {
+  "upn": "user0237@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 29,
+  "privileged_roles": [],
+  "hr_id": "10237"
+ },
+ {
+  "upn": "user0238@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 9,
+  "privileged_roles": [],
+  "hr_id": "10238"
+ },
+ {
+  "upn": "user0239@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 27,
+  "privileged_roles": [],
+  "hr_id": "10239"
+ },
+ {
+  "upn": "user0240@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 10,
+  "privileged_roles": [],
+  "hr_id": "10240"
+ },
+ {
+  "upn": "user0241@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 23,
+  "privileged_roles": [],
+  "hr_id": "10241"
+ },
+ {
+  "upn": "user0242@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 1,
+  "privileged_roles": [],
+  "hr_id": "10242"
+ },
+ {
+  "upn": "user0243@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 283,
+  "privileged_roles": [],
+  "hr_id": "10243"
+ },
+ {
+  "upn": "user0244@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 14,
+  "privileged_roles": [],
+  "hr_id": "10244"
+ },
+ {
+  "upn": "user0245@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 29,
+  "privileged_roles": [],
+  "hr_id": "10245"
+ },
+ {
+  "upn": "user0246@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 8,
+  "privileged_roles": [],
+  "hr_id": "10246"
+ },
+ {
+  "upn": "user0247@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 29,
+  "privileged_roles": [],
+  "hr_id": "10247"
+ },
+ {
+  "upn": "user0248@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 13,
+  "privileged_roles": [],
+  "hr_id": "10248"
+ },
+ {
+  "upn": "user0249@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 30,
+  "privileged_roles": [],
+  "hr_id": "10249"
+ },
+ {
+  "upn": "user0250@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 28,
+  "privileged_roles": [],
+  "hr_id": "10250"
+ },
+ {
+  "upn": "user0251@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 30,
+  "privileged_roles": [],
+  "hr_id": "10251"
+ },
+ {
+  "upn": "user0252@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 18,
+  "privileged_roles": [],
+  "hr_id": "10252"
+ },
+ {
+  "upn": "user0253@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 23,
+  "privileged_roles": [],
+  "hr_id": "10253"
+ },
+ {
+  "upn": "user0254@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 8,
+  "privileged_roles": [],
+  "hr_id": "10254"
+ },
+ {
+  "upn": "user0255@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 19,
+  "privileged_roles": [],
+  "hr_id": "10255"
+ },
+ {
+  "upn": "user0256@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 21,
+  "privileged_roles": [],
+  "hr_id": "10256"
+ },
+ {
+  "upn": "user0257@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 20,
+  "privileged_roles": [],
+  "hr_id": "10257"
+ },
+ {
+  "upn": "user0258@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 18,
+  "privileged_roles": [],
+  "hr_id": "10258"
+ },
+ {
+  "upn": "user0259@example.org",
+  "enabled": true,
+  "mfa_registered": false,
+  "last_sign_in_days": 4,
+  "privileged_roles": [],
+  "hr_id": "10259"
+ },
+ {
+  "upn": "user0260@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 19,
+  "privileged_roles": [],
+  "hr_id": "10260"
+ },
+ {
+  "upn": "user0261@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 5,
+  "privileged_roles": [],
+  "hr_id": "10261"
+ },
+ {
+  "upn": "user0262@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 18,
+  "privileged_roles": [],
+  "hr_id": "10262"
+ },
+ {
+  "upn": "user0263@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 17,
+  "privileged_roles": [],
+  "hr_id": "10263"
+ },
+ {
+  "upn": "user0264@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 12,
+  "privileged_roles": [],
+  "hr_id": "10264"
+ },
+ {
+  "upn": "user0265@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 2,
+  "privileged_roles": [],
+  "hr_id": "10265"
+ },
+ {
+  "upn": "user0266@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 8,
+  "privileged_roles": [],
+  "hr_id": "10266"
+ },
+ {
+  "upn": "user0267@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 5,
+  "privileged_roles": [],
+  "hr_id": "10267"
+ },
+ {
+  "upn": "user0268@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 1,
+  "privileged_roles": [],
+  "hr_id": "10268"
+ },
+ {
+  "upn": "user0269@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 19,
+  "privileged_roles": [],
+  "hr_id": "10269"
+ },
+ {
+  "upn": "user0270@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 27,
+  "privileged_roles": [],
+  "hr_id": "10270"
+ },
+ {
+  "upn": "user0271@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 13,
+  "privileged_roles": [],
+  "hr_id": "10271"
+ },
+ {
+  "upn": "user0272@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 6,
+  "privileged_roles": [],
+  "hr_id": "10272"
+ },
+ {
+  "upn": "user0273@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 22,
+  "privileged_roles": [],
+  "hr_id": "10273"
+ },
+ {
+  "upn": "user0274@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 29,
+  "privileged_roles": [],
+  "hr_id": "10274"
+ },
+ {
+  "upn": "user0275@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 21,
+  "privileged_roles": [],
+  "hr_id": "10275"
+ },
+ {
+  "upn": "user0276@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 23,
+  "privileged_roles": [],
+  "hr_id": "10276"
+ },
+ {
+  "upn": "user0277@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 0,
+  "privileged_roles": [
+   "User Administrator"
+  ],
+  "hr_id": "10277"
+ },
+ {
+  "upn": "user0278@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 24,
+  "privileged_roles": [],
+  "hr_id": "10278"
+ },
+ {
+  "upn": "user0279@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 15,
+  "privileged_roles": [],
+  "hr_id": "10279"
+ },
+ {
+  "upn": "user0280@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 14,
+  "privileged_roles": [],
+  "hr_id": "10280"
+ },
+ {
+  "upn": "user0281@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 25,
+  "privileged_roles": [],
+  "hr_id": "10281"
+ },
+ {
+  "upn": "user0282@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 11,
+  "privileged_roles": [],
+  "hr_id": "10282"
+ },
+ {
+  "upn": "user0283@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 14,
+  "privileged_roles": [],
+  "hr_id": "10283"
+ },
+ {
+  "upn": "user0284@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 10,
+  "privileged_roles": [],
+  "hr_id": "10284"
+ },
+ {
+  "upn": "user0285@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 27,
+  "privileged_roles": [],
+  "hr_id": "10285"
+ },
+ {
+  "upn": "user0286@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 26,
+  "privileged_roles": [],
+  "hr_id": "10286"
+ },
+ {
+  "upn": "user0287@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 3,
+  "privileged_roles": [],
+  "hr_id": "10287"
+ },
+ {
+  "upn": "user0288@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 3,
+  "privileged_roles": [],
+  "hr_id": "10288"
+ },
+ {
+  "upn": "user0289@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 29,
+  "privileged_roles": [],
+  "hr_id": "10289"
+ },
+ {
+  "upn": "user0290@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 23,
+  "privileged_roles": [],
+  "hr_id": "10290"
+ },
+ {
+  "upn": "user0291@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 16,
+  "privileged_roles": [],
+  "hr_id": "10291"
+ },
+ {
+  "upn": "user0292@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 6,
+  "privileged_roles": [],
+  "hr_id": "10292"
+ },
+ {
+  "upn": "user0293@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 191,
+  "privileged_roles": [],
+  "hr_id": "10293"
+ },
+ {
+  "upn": "user0294@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 24,
+  "privileged_roles": [],
+  "hr_id": "10294"
+ },
+ {
+  "upn": "user0295@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 2,
+  "privileged_roles": [],
+  "hr_id": "10295"
+ },
+ {
+  "upn": "user0296@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 9,
+  "privileged_roles": [],
+  "hr_id": "10296"
+ },
+ {
+  "upn": "user0297@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 5,
+  "privileged_roles": [],
+  "hr_id": "10297"
+ },
+ {
+  "upn": "user0298@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 29,
+  "privileged_roles": [],
+  "hr_id": "10298"
+ },
+ {
+  "upn": "user0299@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 10,
+  "privileged_roles": [],
+  "hr_id": "10299"
+ },
+ {
+  "upn": "user0300@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 23,
+  "privileged_roles": [],
+  "hr_id": "10300"
+ },
+ {
+  "upn": "user0301@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 7,
+  "privileged_roles": [],
+  "hr_id": "10301"
+ },
+ {
+  "upn": "user0302@example.org",
+  "enabled": true,
+  "mfa_registered": false,
+  "last_sign_in_days": 29,
+  "privileged_roles": [],
+  "hr_id": "10302"
+ },
+ {
+  "upn": "user0303@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 3,
+  "privileged_roles": [],
+  "hr_id": "10303"
+ },
+ {
+  "upn": "user0304@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 18,
+  "privileged_roles": [],
+  "hr_id": "10304"
+ },
+ {
+  "upn": "user0305@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 18,
+  "privileged_roles": [],
+  "hr_id": "10305"
+ },
+ {
+  "upn": "user0306@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 26,
+  "privileged_roles": [],
+  "hr_id": "10306"
+ },
+ {
+  "upn": "user0307@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 24,
+  "privileged_roles": [],
+  "hr_id": "10307"
+ },
+ {
+  "upn": "user0308@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 29,
+  "privileged_roles": [],
+  "hr_id": "10308"
+ },
+ {
+  "upn": "user0309@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 21,
+  "privileged_roles": [],
+  "hr_id": "10309"
+ },
+ {
+  "upn": "user0310@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 2,
+  "privileged_roles": [],
+  "hr_id": "10310"
+ },
+ {
+  "upn": "user0311@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 12,
+  "privileged_roles": [],
+  "hr_id": "10311"
+ },
+ {
+  "upn": "user0312@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 8,
+  "privileged_roles": [],
+  "hr_id": "10312"
+ },
+ {
+  "upn": "user0313@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 16,
+  "privileged_roles": [],
+  "hr_id": "10313"
+ },
+ {
+  "upn": "user0314@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 20,
+  "privileged_roles": [],
+  "hr_id": "10314"
+ },
+ {
+  "upn": "user0315@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 14,
+  "privileged_roles": [],
+  "hr_id": "10315"
+ },
+ {
+  "upn": "user0316@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 23,
+  "privileged_roles": [],
+  "hr_id": "10316"
+ },
+ {
+  "upn": "user0317@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 20,
+  "privileged_roles": [],
+  "hr_id": "10317"
+ },
+ {
+  "upn": "user0318@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 15,
+  "privileged_roles": [],
+  "hr_id": "10318"
+ },
+ {
+  "upn": "user0319@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 18,
+  "privileged_roles": [],
+  "hr_id": "10319"
+ },
+ {
+  "upn": "user0320@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 17,
+  "privileged_roles": [],
+  "hr_id": "10320"
+ },
+ {
+  "upn": "user0321@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 5,
+  "privileged_roles": [],
+  "hr_id": "10321"
+ },
+ {
+  "upn": "user0322@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 14,
+  "privileged_roles": [
+   "User Administrator"
+  ],
+  "hr_id": "10322"
+ },
+ {
+  "upn": "user0323@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 194,
+  "privileged_roles": [],
+  "hr_id": "10323"
+ },
+ {
+  "upn": "user0324@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 23,
+  "privileged_roles": [],
+  "hr_id": "10324"
+ },
+ {
+  "upn": "user0325@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 13,
+  "privileged_roles": [],
+  "hr_id": "10325"
+ },
+ {
+  "upn": "user0326@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 234,
+  "privileged_roles": [],
+  "hr_id": "10326"
+ },
+ {
+  "upn": "user0327@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 9,
+  "privileged_roles": [],
+  "hr_id": "10327"
+ },
+ {
+  "upn": "user0328@example.org",
+  "enabled": true,
+  "mfa_registered": false,
+  "last_sign_in_days": 23,
+  "privileged_roles": [],
+  "hr_id": "10328"
+ },
+ {
+  "upn": "user0329@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 13,
+  "privileged_roles": [],
+  "hr_id": "10329"
+ },
+ {
+  "upn": "user0330@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 26,
+  "privileged_roles": [],
+  "hr_id": "10330"
+ },
+ {
+  "upn": "user0331@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 0,
+  "privileged_roles": [],
+  "hr_id": "10331"
+ },
+ {
+  "upn": "user0332@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 366,
+  "privileged_roles": [],
+  "hr_id": "10332"
+ },
+ {
+  "upn": "user0333@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 19,
+  "privileged_roles": [],
+  "hr_id": "10333"
+ },
+ {
+  "upn": "user0334@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 11,
+  "privileged_roles": [],
+  "hr_id": "10334"
+ },
+ {
+  "upn": "user0335@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 15,
+  "privileged_roles": [],
+  "hr_id": "10335"
+ },
+ {
+  "upn": "user0336@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 11,
+  "privileged_roles": [],
+  "hr_id": "10336"
+ },
+ {
+  "upn": "user0337@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 22,
+  "privileged_roles": [],
+  "hr_id": "10337"
+ },
+ {
+  "upn": "user0338@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 26,
+  "privileged_roles": [],
+  "hr_id": "10338"
+ },
+ {
+  "upn": "user0339@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 18,
+  "privileged_roles": [],
+  "hr_id": "10339"
+ },
+ {
+  "upn": "user0340@example.org",
+  "enabled": true,
+  "mfa_registered": false,
+  "last_sign_in_days": 0,
+  "privileged_roles": [],
+  "hr_id": "10340"
+ },
+ {
+  "upn": "user0341@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 21,
+  "privileged_roles": [],
+  "hr_id": "10341"
+ },
+ {
+  "upn": "user0342@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 4,
+  "privileged_roles": [],
+  "hr_id": "10342"
+ },
+ {
+  "upn": "user0343@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 16,
+  "privileged_roles": [],
+  "hr_id": "10343"
+ },
+ {
+  "upn": "user0344@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 14,
+  "privileged_roles": [],
+  "hr_id": "10344"
+ },
+ {
+  "upn": "user0345@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 1,
+  "privileged_roles": [],
+  "hr_id": "10345"
+ },
+ {
+  "upn": "user0346@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 12,
+  "privileged_roles": [],
+  "hr_id": "10346"
+ },
+ {
+  "upn": "user0347@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 118,
+  "privileged_roles": [],
+  "hr_id": "10347"
+ },
+ {
+  "upn": "user0348@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 27,
+  "privileged_roles": [],
+  "hr_id": "10348"
+ },
+ {
+  "upn": "user0349@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 30,
+  "privileged_roles": [],
+  "hr_id": "10349"
+ },
+ {
+  "upn": "user0350@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 22,
+  "privileged_roles": [],
+  "hr_id": "10350"
+ },
+ {
+  "upn": "user0351@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 12,
+  "privileged_roles": [],
+  "hr_id": "10351"
+ },
+ {
+  "upn": "user0352@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 27,
+  "privileged_roles": [],
+  "hr_id": "10352"
+ },
+ {
+  "upn": "user0353@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 29,
+  "privileged_roles": [],
+  "hr_id": "10353"
+ },
+ {
+  "upn": "user0354@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 13,
+  "privileged_roles": [],
+  "hr_id": "10354"
+ },
+ {
+  "upn": "user0355@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 6,
+  "privileged_roles": [],
+  "hr_id": "10355"
+ },
+ {
+  "upn": "user0356@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 25,
+  "privileged_roles": [],
+  "hr_id": "10356"
+ },
+ {
+  "upn": "user0357@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 30,
+  "privileged_roles": [],
+  "hr_id": "10357"
+ },
+ {
+  "upn": "user0358@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 14,
+  "privileged_roles": [],
+  "hr_id": "10358"
+ },
+ {
+  "upn": "user0359@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 297,
+  "privileged_roles": [],
+  "hr_id": "10359"
+ },
+ {
+  "upn": "user0360@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 16,
+  "privileged_roles": [],
+  "hr_id": "10360"
+ },
+ {
+  "upn": "user0361@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 4,
+  "privileged_roles": [],
+  "hr_id": "10361"
+ },
+ {
+  "upn": "user0362@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 7,
+  "privileged_roles": [],
+  "hr_id": "10362"
+ },
+ {
+  "upn": "user0363@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 25,
+  "privileged_roles": [],
+  "hr_id": "10363"
+ },
+ {
+  "upn": "user0364@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 12,
+  "privileged_roles": [],
+  "hr_id": "10364"
+ },
+ {
+  "upn": "user0365@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 27,
+  "privileged_roles": [],
+  "hr_id": "10365"
+ },
+ {
+  "upn": "user0366@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 13,
+  "privileged_roles": [],
+  "hr_id": "10366"
+ },
+ {
+  "upn": "user0367@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 5,
+  "privileged_roles": [],
+  "hr_id": "10367"
+ },
+ {
+  "upn": "user0368@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 1,
+  "privileged_roles": [],
+  "hr_id": "10368"
+ },
+ {
+  "upn": "user0369@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 20,
+  "privileged_roles": [],
+  "hr_id": "10369"
+ },
+ {
+  "upn": "user0370@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 13,
+  "privileged_roles": [],
+  "hr_id": "10370"
+ },
+ {
+  "upn": "user0371@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 9,
+  "privileged_roles": [],
+  "hr_id": "10371"
+ },
+ {
+  "upn": "user0372@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 1,
+  "privileged_roles": [],
+  "hr_id": "10372"
+ },
+ {
+  "upn": "user0373@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 12,
+  "privileged_roles": [
+   "User Administrator"
+  ],
+  "hr_id": "10373"
+ },
+ {
+  "upn": "user0374@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 22,
+  "privileged_roles": [],
+  "hr_id": "10374"
+ },
+ {
+  "upn": "user0375@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 29,
+  "privileged_roles": [],
+  "hr_id": "10375"
+ },
+ {
+  "upn": "user0376@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 17,
+  "privileged_roles": [],
+  "hr_id": "10376"
+ },
+ {
+  "upn": "user0377@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 1,
+  "privileged_roles": [],
+  "hr_id": "10377"
+ },
+ {
+  "upn": "user0378@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 4,
+  "privileged_roles": [],
+  "hr_id": "10378"
+ },
+ {
+  "upn": "user0379@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 4,
+  "privileged_roles": [],
+  "hr_id": "10379"
+ },
+ {
+  "upn": "user0380@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 20,
+  "privileged_roles": [],
+  "hr_id": "10380"
+ },
+ {
+  "upn": "user0381@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 14,
+  "privileged_roles": [],
+  "hr_id": "10381"
+ },
+ {
+  "upn": "user0382@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 28,
+  "privileged_roles": [],
+  "hr_id": "10382"
+ },
+ {
+  "upn": "user0383@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 14,
+  "privileged_roles": [],
+  "hr_id": "10383"
+ },
+ {
+  "upn": "user0384@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 24,
+  "privileged_roles": [],
+  "hr_id": "10384"
+ },
+ {
+  "upn": "user0385@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 15,
+  "privileged_roles": [],
+  "hr_id": "10385"
+ },
+ {
+  "upn": "user0386@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 20,
+  "privileged_roles": [],
+  "hr_id": "10386"
+ },
+ {
+  "upn": "user0387@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 4,
+  "privileged_roles": [],
+  "hr_id": "10387"
+ },
+ {
+  "upn": "user0388@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 9,
+  "privileged_roles": [],
+  "hr_id": "10388"
+ },
+ {
+  "upn": "user0389@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 11,
+  "privileged_roles": [],
+  "hr_id": "10389"
+ },
+ {
+  "upn": "user0390@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 26,
+  "privileged_roles": [],
+  "hr_id": "10390"
+ },
+ {
+  "upn": "user0391@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 9,
+  "privileged_roles": [],
+  "hr_id": "10391"
+ },
+ {
+  "upn": "user0392@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 14,
+  "privileged_roles": [],
+  "hr_id": "10392"
+ },
+ {
+  "upn": "user0393@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 11,
+  "privileged_roles": [],
+  "hr_id": "10393"
+ },
+ {
+  "upn": "user0394@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 1,
+  "privileged_roles": [],
+  "hr_id": "10394"
+ },
+ {
+  "upn": "user0395@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 26,
+  "privileged_roles": [],
+  "hr_id": "10395"
+ },
+ {
+  "upn": "user0396@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 11,
+  "privileged_roles": [],
+  "hr_id": "10396"
+ },
+ {
+  "upn": "user0397@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 20,
+  "privileged_roles": [],
+  "hr_id": "10397"
+ },
+ {
+  "upn": "user0398@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 260,
+  "privileged_roles": [],
+  "hr_id": "10398"
+ },
+ {
+  "upn": "user0399@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 20,
+  "privileged_roles": [],
+  "hr_id": "10399"
+ },
+ {
+  "upn": "user0400@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 23,
+  "privileged_roles": [],
+  "hr_id": "10400"
+ },
+ {
+  "upn": "user0401@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 7,
+  "privileged_roles": [],
+  "hr_id": "10401"
+ },
+ {
+  "upn": "user0402@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 6,
+  "privileged_roles": [],
+  "hr_id": "10402"
+ },
+ {
+  "upn": "user0403@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 22,
+  "privileged_roles": [],
+  "hr_id": "10403"
+ },
+ {
+  "upn": "user0404@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 23,
+  "privileged_roles": [],
+  "hr_id": "10404"
+ },
+ {
+  "upn": "user0405@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 4,
+  "privileged_roles": [],
+  "hr_id": "10405"
+ },
+ {
+  "upn": "user0406@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 16,
+  "privileged_roles": [],
+  "hr_id": "10406"
+ },
+ {
+  "upn": "user0407@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 6,
+  "privileged_roles": [],
+  "hr_id": "10407"
+ },
+ {
+  "upn": "user0408@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 12,
+  "privileged_roles": [],
+  "hr_id": "10408"
+ },
+ {
+  "upn": "user0409@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 14,
+  "privileged_roles": [],
+  "hr_id": "10409"
+ },
+ {
+  "upn": "user0410@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 27,
+  "privileged_roles": [],
+  "hr_id": "10410"
+ },
+ {
+  "upn": "user0411@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 24,
+  "privileged_roles": [],
+  "hr_id": "10411"
+ },
+ {
+  "upn": "user0412@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 113,
+  "privileged_roles": [],
+  "hr_id": "10412"
+ },
+ {
+  "upn": "user0413@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 29,
+  "privileged_roles": [],
+  "hr_id": "10413"
+ },
+ {
+  "upn": "user0414@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 14,
+  "privileged_roles": [],
+  "hr_id": "10414"
+ },
+ {
+  "upn": "user0415@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 17,
+  "privileged_roles": [],
+  "hr_id": "10415"
+ },
+ {
+  "upn": "user0416@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 30,
+  "privileged_roles": [],
+  "hr_id": "10416"
+ },
+ {
+  "upn": "user0417@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 1,
+  "privileged_roles": [],
+  "hr_id": "10417"
+ },
+ {
+  "upn": "user0418@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 22,
+  "privileged_roles": [],
+  "hr_id": "10418"
+ },
+ {
+  "upn": "user0419@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 9,
+  "privileged_roles": [],
+  "hr_id": "10419"
+ },
+ {
+  "upn": "user0420@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 14,
+  "privileged_roles": [],
+  "hr_id": "10420"
+ },
+ {
+  "upn": "user0421@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 7,
+  "privileged_roles": [],
+  "hr_id": "10421"
+ },
+ {
+  "upn": "user0422@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 4,
+  "privileged_roles": [],
+  "hr_id": "10422"
+ },
+ {
+  "upn": "user0423@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 4,
+  "privileged_roles": [],
+  "hr_id": "10423"
+ },
+ {
+  "upn": "user0424@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 20,
+  "privileged_roles": [],
+  "hr_id": "10424"
+ },
+ {
+  "upn": "user0425@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 4,
+  "privileged_roles": [],
+  "hr_id": "10425"
+ },
+ {
+  "upn": "user0426@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 11,
+  "privileged_roles": [],
+  "hr_id": "10426"
+ },
+ {
+  "upn": "user0427@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 16,
+  "privileged_roles": [],
+  "hr_id": "10427"
+ },
+ {
+  "upn": "user0428@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 21,
+  "privileged_roles": [],
+  "hr_id": "10428"
+ },
+ {
+  "upn": "user0429@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 23,
+  "privileged_roles": [],
+  "hr_id": "10429"
+ },
+ {
+  "upn": "user0430@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 18,
+  "privileged_roles": [],
+  "hr_id": "10430"
+ },
+ {
+  "upn": "user0431@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 13,
+  "privileged_roles": [],
+  "hr_id": "10431"
+ },
+ {
+  "upn": "user0432@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 0,
+  "privileged_roles": [],
+  "hr_id": "10432"
+ },
+ {
+  "upn": "user0433@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 6,
+  "privileged_roles": [],
+  "hr_id": "10433"
+ },
+ {
+  "upn": "user0434@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 157,
+  "privileged_roles": [],
+  "hr_id": "10434"
+ },
+ {
+  "upn": "user0435@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 10,
+  "privileged_roles": [],
+  "hr_id": "10435"
+ },
+ {
+  "upn": "user0436@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 6,
+  "privileged_roles": [],
+  "hr_id": "10436"
+ },
+ {
+  "upn": "user0437@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 21,
+  "privileged_roles": [],
+  "hr_id": "10437"
+ },
+ {
+  "upn": "user0438@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 19,
+  "privileged_roles": [],
+  "hr_id": "10438"
+ },
+ {
+  "upn": "user0439@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 0,
+  "privileged_roles": [],
+  "hr_id": "10439"
+ },
+ {
+  "upn": "user0440@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 10,
+  "privileged_roles": [],
+  "hr_id": "10440"
+ },
+ {
+  "upn": "user0441@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 11,
+  "privileged_roles": [],
+  "hr_id": "10441"
+ },
+ {
+  "upn": "user0442@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 208,
+  "privileged_roles": [],
+  "hr_id": "10442"
+ },
+ {
+  "upn": "user0443@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 9,
+  "privileged_roles": [],
+  "hr_id": "10443"
+ },
+ {
+  "upn": "user0444@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 0,
+  "privileged_roles": [],
+  "hr_id": "10444"
+ },
+ {
+  "upn": "user0445@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 105,
+  "privileged_roles": [],
+  "hr_id": "10445"
+ },
+ {
+  "upn": "user0446@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 24,
+  "privileged_roles": [],
+  "hr_id": "10446"
+ },
+ {
+  "upn": "user0447@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 27,
+  "privileged_roles": [],
+  "hr_id": "10447"
+ },
+ {
+  "upn": "user0448@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 6,
+  "privileged_roles": [],
+  "hr_id": "10448"
+ },
+ {
+  "upn": "user0449@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 0,
+  "privileged_roles": [
+   "User Administrator"
+  ],
+  "hr_id": "10449"
+ },
+ {
+  "upn": "user0450@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 29,
+  "privileged_roles": [],
+  "hr_id": "10450"
+ },
+ {
+  "upn": "user0451@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 7,
+  "privileged_roles": [],
+  "hr_id": "10451"
+ },
+ {
+  "upn": "user0452@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 15,
+  "privileged_roles": [],
+  "hr_id": "10452"
+ },
+ {
+  "upn": "user0453@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 8,
+  "privileged_roles": [],
+  "hr_id": "10453"
+ },
+ {
+  "upn": "user0454@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 10,
+  "privileged_roles": [],
+  "hr_id": "10454"
+ },
+ {
+  "upn": "user0455@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 28,
+  "privileged_roles": [],
+  "hr_id": "10455"
+ },
+ {
+  "upn": "user0456@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 29,
+  "privileged_roles": [],
+  "hr_id": "10456"
+ },
+ {
+  "upn": "user0457@example.org",
+  "enabled": true,
+  "mfa_registered": false,
+  "last_sign_in_days": 29,
+  "privileged_roles": [],
+  "hr_id": "10457"
+ },
+ {
+  "upn": "user0458@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 2,
+  "privileged_roles": [],
+  "hr_id": "10458"
+ },
+ {
+  "upn": "user0459@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 1,
+  "privileged_roles": [],
+  "hr_id": "10459"
+ },
+ {
+  "upn": "user0460@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 7,
+  "privileged_roles": [],
+  "hr_id": "10460"
+ },
+ {
+  "upn": "user0461@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 2,
+  "privileged_roles": [],
+  "hr_id": "10461"
+ },
+ {
+  "upn": "user0462@example.org",
+  "enabled": true,
+  "mfa_registered": false,
+  "last_sign_in_days": 7,
+  "privileged_roles": [],
+  "hr_id": "10462"
+ },
+ {
+  "upn": "user0463@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 30,
+  "privileged_roles": [],
+  "hr_id": "10463"
+ },
+ {
+  "upn": "user0464@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 5,
+  "privileged_roles": [],
+  "hr_id": "10464"
+ },
+ {
+  "upn": "user0465@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 25,
+  "privileged_roles": [],
+  "hr_id": "10465"
+ },
+ {
+  "upn": "user0466@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 17,
+  "privileged_roles": [],
+  "hr_id": "10466"
+ },
+ {
+  "upn": "user0467@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 4,
+  "privileged_roles": [],
+  "hr_id": "10467"
+ },
+ {
+  "upn": "user0468@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 7,
+  "privileged_roles": [],
+  "hr_id": "10468"
+ },
+ {
+  "upn": "user0469@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 21,
+  "privileged_roles": [],
+  "hr_id": "10469"
+ },
+ {
+  "upn": "user0470@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 22,
+  "privileged_roles": [],
+  "hr_id": "10470"
+ },
+ {
+  "upn": "user0471@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 18,
+  "privileged_roles": [],
+  "hr_id": "10471"
+ },
+ {
+  "upn": "user0472@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 12,
+  "privileged_roles": [],
+  "hr_id": "10472"
+ },
+ {
+  "upn": "user0473@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 19,
+  "privileged_roles": [],
+  "hr_id": "10473"
+ },
+ {
+  "upn": "user0474@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 8,
+  "privileged_roles": [],
+  "hr_id": "10474"
+ },
+ {
+  "upn": "user0475@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 2,
+  "privileged_roles": [],
+  "hr_id": "10475"
+ },
+ {
+  "upn": "user0476@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 5,
+  "privileged_roles": [],
+  "hr_id": "10476"
+ },
+ {
+  "upn": "user0477@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 27,
+  "privileged_roles": [],
+  "hr_id": "10477"
+ },
+ {
+  "upn": "user0478@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 16,
+  "privileged_roles": [],
+  "hr_id": "10478"
+ },
+ {
+  "upn": "user0479@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 14,
+  "privileged_roles": [],
+  "hr_id": "10479"
+ },
+ {
+  "upn": "user0480@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 21,
+  "privileged_roles": [],
+  "hr_id": "10480"
+ },
+ {
+  "upn": "user0481@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 25,
+  "privileged_roles": [],
+  "hr_id": "10481"
+ },
+ {
+  "upn": "user0482@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 5,
+  "privileged_roles": [],
+  "hr_id": "10482"
+ },
+ {
+  "upn": "user0483@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 16,
+  "privileged_roles": [],
+  "hr_id": "10483"
+ },
+ {
+  "upn": "user0484@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 24,
+  "privileged_roles": [],
+  "hr_id": "10484"
+ },
+ {
+  "upn": "user0485@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 9,
+  "privileged_roles": [],
+  "hr_id": "10485"
+ },
+ {
+  "upn": "user0486@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 29,
+  "privileged_roles": [],
+  "hr_id": "10486"
+ },
+ {
+  "upn": "user0487@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 24,
+  "privileged_roles": [],
+  "hr_id": "10487"
+ },
+ {
+  "upn": "user0488@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 24,
+  "privileged_roles": [],
+  "hr_id": "10488"
+ },
+ {
+  "upn": "user0489@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 13,
+  "privileged_roles": [],
+  "hr_id": "10489"
+ },
+ {
+  "upn": "user0490@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 16,
+  "privileged_roles": [],
+  "hr_id": "10490"
+ },
+ {
+  "upn": "user0491@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 9,
+  "privileged_roles": [],
+  "hr_id": "10491"
+ },
+ {
+  "upn": "user0492@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 2,
+  "privileged_roles": [],
+  "hr_id": "10492"
+ },
+ {
+  "upn": "user0493@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 14,
+  "privileged_roles": [],
+  "hr_id": "10493"
+ },
+ {
+  "upn": "user0494@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 23,
+  "privileged_roles": [],
+  "hr_id": "10494"
+ },
+ {
+  "upn": "user0495@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 4,
+  "privileged_roles": [],
+  "hr_id": "10495"
+ },
+ {
+  "upn": "user0496@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 16,
+  "privileged_roles": [],
+  "hr_id": "10496"
+ },
+ {
+  "upn": "user0497@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 28,
+  "privileged_roles": [],
+  "hr_id": "10497"
+ },
+ {
+  "upn": "user0498@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 27,
+  "privileged_roles": [],
+  "hr_id": "10498"
+ },
+ {
+  "upn": "user0499@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 11,
+  "privileged_roles": [],
+  "hr_id": "10499"
+ },
+ {
+  "upn": "contractor00@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 5,
+  "privileged_roles": [],
+  "hr_id": ""
+ },
+ {
+  "upn": "contractor01@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 5,
+  "privileged_roles": [],
+  "hr_id": ""
+ },
+ {
+  "upn": "contractor02@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 5,
+  "privileged_roles": [],
+  "hr_id": ""
+ },
+ {
+  "upn": "contractor03@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 5,
+  "privileged_roles": [],
+  "hr_id": ""
+ },
+ {
+  "upn": "contractor04@example.org",
+  "enabled": true,
+  "mfa_registered": true,
+  "last_sign_in_days": 5,
+  "privileged_roles": [],
+  "hr_id": ""
+ }
+]

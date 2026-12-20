@@ -1,0 +1,8 @@
+{
+  "a.lee@example.org": ["finance-users"],
+  "b.khan@example.org": ["engineering-users", "finance-users"],
+  "c.ortiz@example.org": ["operations-users"],
+  "d.nguyen@example.org": ["it-admins", "it-users"],
+  "e.smith@example.org": ["finance-users"],
+  "f.contractor@example.org": ["engineering-users"]
+}

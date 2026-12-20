@@ -1,0 +1,8 @@
+[
+  {"upn": "a.lee@example.org", "enabled": true, "mfa_registered": true, "last_sign_in_days": 1, "privileged_roles": [], "hr_id": "1001"},
+  {"upn": "b.khan@example.org", "enabled": true, "mfa_registered": false, "last_sign_in_days": 3, "privileged_roles": [], "hr_id": "1002"},
+  {"upn": "c.ortiz@example.org", "enabled": true, "mfa_registered": true, "last_sign_in_days": 120, "privileged_roles": [], "hr_id": "1003"},
+  {"upn": "d.nguyen@example.org", "enabled": true, "mfa_registered": true, "last_sign_in_days": 2, "privileged_roles": ["Global Administrator"], "hr_id": "1004"},
+  {"upn": "e.smith@example.org", "enabled": true, "mfa_registered": false, "last_sign_in_days": 30, "privileged_roles": ["User Administrator"], "hr_id": "1005"},
+  {"upn": "f.contractor@example.org", "enabled": true, "mfa_registered": true, "last_sign_in_days": 10, "privileged_roles": [], "hr_id": ""}
+]
